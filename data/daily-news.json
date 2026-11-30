@@ -1,130 +1,122 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "categories": {
     "technology": [
       {
-        "title": "The Big List Of Upcoming Video Game Remakes - Game Informer",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSU1IbmROYTNqclhEMko3RlFXcXdXSW1qZHlLX2VVa0xZNlRhd1I0VVdCWXhBMDgyU3FUVVVzUWlkdS1ub2NmMUZXNDJiaWMwLWlhdFpyVEE2MlZtbEUwSEhmdEQ4NGJrRFotUGloRmxMTmVpSUJ0UC1mdVpac0xmM3U1ZXdVZw?oc=5",
-        "source": "Google News",
-        "publishedAt": "2026-11-28T10:51:28Z",
-        "image": null
-      },
-      {
-        "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price - The Verge",
-        "description": "Apple’s 13-inch M5 MacBook Air is on sale for $999 ($300 off) for Black Friday, while the larger 15-inch model is down to $1,199.",
-        "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-        "source": "The Verge",
-        "publishedAt": "2026-11-28T03:30:00Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0010.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-      },
-      {
-        "title": "These 34 Black Friday headphone and earbud deals are some of the best I’ve ever seen - CNN",
-        "description": null,
-        "url": "https://www.cnn.com/cnn-underscored/deals/black-friday-headphone-earbud-deals-2026-11-27",
+        "title": "I test headphones daily. These 38 Cyber Monday deals are some of my favorite ever - CNN",
+        "description": "Our audio expert found the best headphone and earbud deals you can find for Cyber Monday, including big savings on Apple AirPods, Beats, Bose and Sony.",
+        "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-headphone-earbud-deals-2026-11-29",
         "source": "CNN",
-        "publishedAt": "2026-11-28T03:20:00Z",
-        "image": null
+        "publishedAt": "2026-11-29T16:30:00Z",
+        "image": "https://media.cnn.com/api/v1/images/stellar/prod/soundcore-aerofit-2-pro-cnnu-2.jpg?c=16x9&q=w_800,c_fill"
       },
       {
-        "title": "Apple is going all in with the iPhone 20 Pro - PhoneArena",
-        "description": null,
-        "url": "https://www.phonearena.com/news/apple-going-all-in-with-iphone-20-pro_id185194",
-        "source": "PhoneArena",
-        "publishedAt": "2026-11-28T01:52:17Z",
-        "image": null
+        "title": "Cyber Monday laptop deals are here, and our PC expert found 30 that are worth it - CNN",
+        "description": "Computers are too pricey these days, so our PC expert found the best Cyber Monday laptop and desktop deals that bring them back to a reasonable price.",
+        "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-laptop-computer-deals-2026-11-29",
+        "source": "CNN",
+        "publishedAt": "2026-11-29T16:02:00Z",
+        "image": "https://media.cnn.com/api/v1/images/stellar/prod/apple-imac-m6-cnnu-03.jpg?c=16x9&q=w_800,c_fill"
       },
       {
-        "title": "GTA 6: The AI race to clone the world's biggest video game for PC - BBC",
-        "description": "With an official PC version potentially still months away, fans are getting impatient.",
-        "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-        "source": "BBC News",
-        "publishedAt": "2026-11-28T01:30:50Z",
-        "image": "https://ichef.bbci.co.uk/news/1024/branded_news/98a4/live/a2c48d10-e97d-11f1-99a1-253766e7ad8b.jpg"
+        "title": "NVIDIA Profile Inspector developer releases G-SYNC tool to reduce OLED VRR flickering - VideoCardz.com",
+        "description": "NVIDIA G-SYNC Tweaks exposes undocumented VRR driver settings. The software prevents premature activation of Low Framerate Compensation on compatible monitors.",
+        "url": "https://videocardz.com/newz/nvidia-profile-inspector-developer-releases-g-sync-tool-to-reduce-oled-vrr-flickering",
+        "source": "Videocardz.com",
+        "publishedAt": "2026-11-29T14:12:14Z",
+        "image": "https://cdn.videocardz.com/1/2026/11/gsync-monitor-key-visual_vcz-1.webp"
+      },
+      {
+        "title": "GTA VI’s Instagram clone is a time waster that’s worth your time - The Verge",
+        "description": "Doomscrolling in Grand Theft Auto 6 is just like real life, except it’s actually fun — and useful. Snapmatic memes are just the beginning.",
+        "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+        "source": "The Verge",
+        "publishedAt": "2026-11-29T14:00:00Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21754fed650-screenshotUrl.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
       }
     ],
     "business": [
       {
-        "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia - WSJ",
+        "title": "Amazon Cyber Monday deals worth shopping today: Live updates on sales from Apple, Yeti, Ninja and so much more for way less - Yahoo",
+        "description": "Amazon is having a massive Cyber Monday sale that includes eye-popping price drops on shoes, gadgets, travel essentials and more.",
+        "url": "https://shopping.yahoo.com/deals/breaking-news/live/amazon-cyber-monday-deals-worth-shopping-today-live-updates-on-sales-from-apple-yeti-ninja-and-so-much-more-for-way-less-120042011.html",
+        "source": "Yahoo Entertainment",
+        "publishedAt": "2026-11-29T18:40:23Z",
+        "image": "https://s.yimg.com/lo/mysterio/api/9d7257d25731daf33b9724efa1debde4fe0f124b799c2d219306f95d945c9178/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Famazon-cyber-monday-deals_2492.jpg"
+      },
+      {
+        "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
         "description": null,
-        "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0",
+        "url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed",
         "source": "The Wall Street Journal",
-        "publishedAt": "2026-11-28T11:35:39Z",
+        "publishedAt": "2026-11-29T17:58:00Z",
         "image": null
       },
       {
-        "title": "November 27, 2026 - Letters from an American | Heather Cox Richardson",
-        "description": "On Monday, November 23, after Nvidia’s board of directors reinstated chief executive officer Jensen Huang under pressure from Trump, the stock market rebounded dramatically from the previous week’s losses.",
-        "url": "https://heathercoxrichardson.substack.com/p/november-27-2026",
-        "source": "Substack.com",
-        "publishedAt": "2026-11-28T07:34:52Z",
-        "image": "https://substackcdn.com/image/fetch/$s_!9Zq0!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fheathercoxrichardson.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D-1871472435%26version%3D9"
+        "title": "How viral moneymaxxing trend can boost your life — and change how you think about cash - New York Post",
+        "description": "With maxxing named Dictionary.com’s word of the year, the moneymaxxing trend is inspiring people to track spending and cut high-interest debt.",
+        "url": "https://nypost.com/2026/11/29/lifestyle/how-the-moneymaxxing-viral-trend-is-helping-financial-goals/",
+        "source": "New York Post",
+        "publishedAt": "2026-11-29T16:34:00Z",
+        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150373888.jpg?quality=75&strip=all&w=1200"
       },
       {
-        "title": "A Denver man is trapping and egging Waymo’s self-driving cars, police say - The Washington Post",
-        "description": "An investigator working for Waymo told police the company has recorded 30 incidents of a bearded, ponytailed man trapping and egging the robotic vehicles.",
-        "url": "https://www.washingtonpost.com/technology/2026/11/27/denver-man-is-trapping-egging-waymos-self-driving-cars-police-say/",
-        "source": "The Washington Post",
-        "publishedAt": "2026-11-28T07:00:00Z",
-        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2F3YOLLSJF4VGN5IHC5KQFL6Y66U_size-normalized.jpg&w=1200"
+        "title": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate - ABC News - Breaking News, Latest News and Videos",
+        "description": null,
+        "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id\\\\u003d138512296",
+        "source": "Abcnews.com",
+        "publishedAt": "2026-11-29T16:22:20Z",
+        "image": null
       },
       {
-        "title": "'Sick To My Stomach': Bob Woodward Reveals Nauseating Trump Inauguration Moment - HuffPost",
-        "description": "The legendary journalist also said billionaire Jeff Bezos “tarnished not only his own reputation, but that of The Washington Post.”",
-        "url": "https://www.huffpost.com/entry/woodward_n_6b0a66c5e4b084fa2e183f89",
-        "source": "HuffPost",
-        "publishedAt": "2026-11-28T06:54:47Z",
-        "image": "https://img.huffingtonpost.com/asset/6b0a774e1800006334d999f6.jpeg?cache=8cFQxAF9cr&ops=1200_630"
-      },
-      {
-        "title": "The mathematicians living through an AI revolution - Financial Times",
-        "description": "Startling digitally assisted discoveries have raised questions about the future of human experts in the field",
-        "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6\\\\u003d1",
-        "source": "Financial Times",
-        "publishedAt": "2026-11-28T05:00:32Z",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3e8d60a0-cf20-49cc-9801-0007edb2352e.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1"
+        "title": "Kevin Hassett defends Huang reinstatement - Politico",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFpZbnFsdEFYcmtHdmticW9mZGQtTE9PVXhWcmlEcDRtVG5xSWF0b2Q4alp3bFMyM1VBLTFoUXMzN3ZDc0NqdkwtaGNaeURFSmVXWGZxQTBDYkJXZFlCMkZfTGFKdlhQOGR4NDBsY2J0WGx6YTlxaUVMWThFWHpWdnpUU0VpOW1tb012Z2V3?oc=5",
+        "source": "Google News",
+        "publishedAt": "2026-11-29T15:53:00Z",
+        "image": null
       }
     ],
     "sports": [
       {
-        "title": "Mason Rudolph: Aftermath of Aaron Rodgers on Pat McAfee was challenging for Steelers - NBC Sports",
-        "description": "\"We obviously had a lot of stuff we had to filter through, and a lot of aftermath with his visit on national television,\" Rudolph said.",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mason-rudolph-aftermath-of-aaron-rodgers-on-pat-mcafee-was-challenging-for-steelers",
-        "source": "NBCSports.com",
-        "publishedAt": "2026-11-28T11:16:27Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/14ff56b/2147483647/strip/true/crop/6000x3375+0+312/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fb8%2Fdc16aa6f4499be6d4eef72fd6009%2F2307188315.jpg"
-      },
-      {
-        "title": "How Mark Pope's inexplicable overtime coaching blunders doomed Kentucky in rock-bottom loss to Wichita State - CBS Sports",
-        "description": "Two baffling tactical miscues in the final 35 seconds of overtime capped an inexcusable collapse and pushed the Wildcats coach onto a scalding hot seat",
-        "url": "https://www.cbssports.com/college-basketball/news/mark-pope-overtime-coaching-blunders-kentucky-wichita-state/",
-        "source": "CBS Sports",
-        "publishedAt": "2026-11-28T05:58:00Z",
-        "image": "https://sportshub.cbsistatic.com/i/r/2026/11/28/191d90ff-f906-4ffb-bc92-ba7d721d16a1/thumbnail/1200x675/8b6f4c434dc61d12dcacd5460b8b954b/gettyimages-2306656359-1.jpg"
-      },
-      {
-        "title": "Luka Dončić shoved by fan in bizarre wristband-tossing incident after Lakers' loss to Spurs - Yahoo Sports",
-        "description": "Luka Dončić had a misadventure on his way off the court.",
-        "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-shoved-by-fan-in-bizarre-wristband-tossing-incident-after-lakers-loss-to-spurs-063200510.html",
-        "source": "Yahoo Entertainment",
-        "publishedAt": "2026-11-28T05:58:00Z",
-        "image": "https://s.yimg.com/lo/mysterio/api/063b9307e938f8a8c949155d6403b630b8ef4e4ce470045d94dc5bb77e2b8696/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F4600a17d-5935-4367-ae54-ff9791d647b6"
-      },
-      {
-        "title": "James Harrison Wonders If Aaron Rodgers Was the 'Problem' After McCarthy, Steelers Upset Broncos - Bleacher Report",
-        "description": "Pittsburgh Steelers legend James Harrison might be shifting his initial stance on Aaron Rodgers' contentious split with his former team.",
-        "url": "https://bleacherreport.com/articles/25538339-james-harrison-wonders-if-aaron-rodgers-was-problem-after-mccarthy-steelers-upset-broncos",
+        "title": "Aaron Rodgers Leaking McCarthy Info Reportedly Was Proposed by Steelers Teammate Before McAfee Show - Bleacher Report",
+        "description": "The public relations battle between Aaron Rodgers, Mike McCarthy and the Pittsburgh Steelers continued on Sunday.",
+        "url": "https://bleacherreport.com/articles/25538937-aaron-rodgers-leaking-mccarthy-info-reportedly-was-proposed-steelers-teammate-mcafee-show",
         "source": "Bleacher Report",
-        "publishedAt": "2026-11-28T05:54:09Z",
-        "image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-11/354c125a63c4490189881cc34f6936a9/Jaguars_Steelers_Football_34653_3565x2006_(0,187).jpg?w=1120&h=630"
+        "publishedAt": "2026-11-29T17:51:10Z",
+        "image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-11/0cac551e885442599e83718623688a20/Steelers_Eagles_Football_87368_6000x3375_(0,107).jpg?w=1120&h=630"
       },
       {
-        "title": "Lakers crumble in second half, fall to Spurs in marquee showdown - Silver Screen and Roll",
-        "description": "After building up a huge first half lead, the Lakers collapsed in the second half to the Spurs.",
-        "url": "https://www.silverscreenandroll.com/lakers-scores-results/129479/lakers-vs-spurs-recap-box-score-stats-final-luka-doncic-austin-reaves",
-        "source": "Silver Screen and Roll ",
-        "publishedAt": "2026-11-28T05:16:00Z",
-        "image": "https://platform.silverscreenandroll.com/wp-content/uploads/sites/144/2026/11/gettyimages-2306669350.jpg?quality=90&strip=all&crop=0%2C10.728494068413%2C100%2C78.543011863174&w=1200"
+        "title": "Alabama lost more than just the Iron Bowl on Saturday, it lost the last of its Saban-era mystique, too - Yahoo Sports",
+        "description": "The Iron Bowl loss on Saturday night could cost Alabama a whole lot more than just one game.",
+        "url": "https://sports.yahoo.com/college-football/article/alabama-lost-more-than-just-the-iron-bowl-on-saturday-it-lost-the-last-of-its-saban-era-mystique-too-171455115.html",
+        "source": "Yahoo Entertainment",
+        "publishedAt": "2026-11-29T17:14:55Z",
+        "image": "https://s.yimg.com/lo/mysterio/api/3a23c0421dc63249e31b06b357044e2f5053152aa90bd90f07a158ae49ee1062/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F6e5540a4-0342-48de-be62-4f53db049201"
+      },
+      {
+        "title": "College basketball rankings: Louisville responds to painful early-season loss by winning Players Era 16 - CBS Sports",
+        "description": "The Cardinals make a huge jump in Sunday's Top 25 And 1 after beating Creighton in Las Vegas",
+        "url": "https://www.cbssports.com/college-basketball/news/updated-rankings-louisville-players-era-16-top-25-and-1/",
+        "source": "CBS Sports",
+        "publishedAt": "2026-11-29T16:54:00Z",
+        "image": "https://sportshub.cbsistatic.com/i/r/2026/11/29/27f2b867-42e7-49dc-877f-2b9bca9a4c70/thumbnail/1200x675/d36fee108810b7fb93135b2fecf78426/louisville-top-25.jpg"
+      },
+      {
+        "title": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury - ESPN",
+        "description": "Bengals wide receiver Tee Higgins is inactive for Sunday's game against the Saints because of a hamstring injury.",
+        "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+        "source": "ESPN",
+        "publishedAt": "2026-11-29T16:43:00Z",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1101%2Fr1739790_1296x729_16%2D9.jpg"
+      },
+      {
+        "title": "NFL Week 12 inactives, injury tracker: What is status for Bengals' Tee Higgins and Jags' Bhayshul Tuten? - CBS Sports",
+        "description": "All the latest injury news and inactives for Week 12",
+        "url": "https://www.cbssports.com/nfl/news/nfl-week-12-inactives-injury-tracker-latest-news-updates/live/",
+        "source": "CBS Sports",
+        "publishedAt": "2026-11-29T16:43:00Z",
+        "image": "https://sportshub.cbsistatic.com/i/r/2026/11/10/02279000-7517-4f85-a658-b1821d30b1bd/thumbnail/1200x675/20da1ff68b432f27c867e0a2c8730269/bhayshul-tuten-jaguars-imagn-images.jpg"
       }
     ]
   }
