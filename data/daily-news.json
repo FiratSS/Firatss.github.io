@@ -1,122 +1,130 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "categories": {
     "technology": [
       {
-        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers - Ars Technica",
-        "description": "The new model rolls out across Google's Gemini ecosystem today.",
-        "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-        "source": "Ars Technica",
-        "publishedAt": "2026-12-08T17:14:00Z",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png"
+        "title": "Sources: Grand Theft Auto 6′ s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later - Kotaku",
+        "description": "The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources",
+        "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+        "source": "Kotaku",
+        "publishedAt": "2026-12-09T19:30:55Z",
+        "image": "https://kotaku.com/app/uploads/2026/01/gta6-1200x675.jpg"
       },
       {
-        "title": "Grand Theft Auto 6 Is GameSpot’s Game Of The Year 2026 - GameSpot",
-        "description": "Here's why Rockstar's latest is deserving of our highest accolade.",
-        "url": "https://www.gamespot.com/articles/grand-theft-auto-6-is-gamespots-game-of-the-year-2026/",
-        "source": "GameSpot",
-        "publishedAt": "2026-12-08T17:02:14Z",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Gamespot_Best-of-2026_Article-Header_GOTY_1-1.jpg"
+        "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC - Gematsu",
+        "description": "Ska Studios and Devoured Studios have announced Salt and Sacrilege, the third entry in its millions-plus-selling Soulslike series. It will launch for PlayStation 5, Xbox Series, Switch 2, Switch, a…",
+        "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
+        "source": "Gematsu",
+        "publishedAt": "2026-12-09T17:57:10Z",
+        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Salt-Sacrilege-Announce_12-09-26.jpg"
       },
       {
-        "title": "Stage Tour Review: A Worthwhile Comeback Show - Game Informer",
-        "description": "Stage Tour (Xbox Series X/S) Review – 8/10: Even if the original novelty of the plastic-instrument genre's peak can't be brought back, Stage Tour is a worthwhile reunion show. - Game Informer",
-        "url": "https://gameinformer.com/review/stage-tour/a-worthwhile-comeback-show",
-        "source": "Gameinformer.com",
-        "publishedAt": "2026-12-08T17:00:00Z",
-        "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/07/98d7189f/st5.jpg.webp"
+        "title": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app - The Verge",
+        "description": "Microsoft is releasing a Windows app that has plenty of features for creating Xbox Dynamic Backgrounds.",
+        "url": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
+        "source": "The Verge",
+        "publishedAt": "2026-12-09T17:48:20Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1.-Dynamic-backgrounds-editor-0b78724e21f04a86abe8_a1effe.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
       },
       {
-        "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage - 9to5Mac",
-        "description": "iOS 27.3 is launching soon with a new advantage for Apple's Calendar app: many core functions can now be performed entirely via Siri.",
-        "url": "https://9to5mac.com/2026/12/08/ios-27-3-gives-apples-calendar-app-convenient-new-advantage/",
-        "source": "9to5Mac",
-        "publishedAt": "2026-12-08T16:42:00Z",
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-calendar-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628"
+        "title": "Morrowind Xbox achievements revealed as classic RPG gets 1,000 Gamerscore to earn - TrueAchievements",
+        "description": "The Elder Scrolls III: Morrowind now has Xbox achievements. Here is the full list of and what you'll need to do to unlock its 1,000 Gamerscore.",
+        "url": "https://www.trueachievements.com/news/morrowind-xbox-achievements",
+        "source": "TrueAchievements",
+        "publishedAt": "2026-12-09T17:37:30Z",
+        "image": "https://www.trueachievements.com/imgs/181707/morrowind-xbox-achievements-revealed-as-classic-rpg-gets-1000-gamerscore-to-earn.jpg"
       },
       {
-        "title": "What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More - IGN",
-        "description": "What new game reveals, announcements, and trailers might we see on December 10? Here's what to expect at The Game Awards 2026.",
-        "url": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
-        "source": "IGN",
-        "publishedAt": "2026-12-08T16:07:33Z",
-        "image": "https://assets-prd.ignimgs.com/2026/12/07/tga-2026-expect-blog-1796644538623.jpg?width=1280&format=jpg&auto=webp&quality=80"
+        "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure - Cybersecurity Dive",
+        "description": "Hundreds of organizations are already impacted and researchers warn that secrets have been targeted for theft.",
+        "url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
+        "source": "Cybersecuritydive.com",
+        "publishedAt": "2026-12-09T16:59:34Z",
+        "image": "https://imgproxy.divecdn.com/TdkWLzuvSB73h9Jv5F_OjkCQ5UlMG_5OYasDVUHZY_A/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDIxMDMwODAzLmpwZw==.webp"
       }
     ],
     "business": [
       {
-        "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates - CNBC",
-        "description": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
-        "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-08T16:30:50Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108566618-1796755443162-108566618-1796755386392-gettyimages-2308330154-NUBANK_NYSE.jpg?v=1796755453&w=1920&h=1080"
-      },
-      {
-        "title": "Stock Market Today: Dow, S&P 500 Fall As Fed Meeting Starts; Anthropic Below Entry, A10 Jams (Live Coverage) - Investor's Business Daily",
-        "description": "Stock Market Today; The Dow rises Tuesday as the Fed meeting kicks off. Tesla stock continues to fall in morning trading.",
-        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/",
-        "source": "Investor's Business Daily",
-        "publishedAt": "2026-12-08T16:05:00Z",
-        "image": "https://www.investors.com/wp-content/uploads/2026/02/stock-claude-anthropic-adobe-scaled.jpeg"
-      },
-      {
-        "title": "Microsoft president calls for regulating advanced AI like nuclear technology - NBC News",
-        "description": "The president of Microsoft has issued a stark warning about the dangers of advancing AI technology, calling for government restrictions.",
-        "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498",
-        "source": "NBC News",
-        "publishedAt": "2026-12-08T15:13:39Z",
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-09/260923-Brad-Smith-microsoft-vl-1154a-df184a.jpg"
-      },
-      {
-        "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall - CNBC",
+        "title": "Dow drops 250 points after Fed forecasts two more hikes next year: Live updates - CNBC",
         "description": null,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WVjhSRkc1T3ZTaTY2d1BWOTFlSHJiZTN2N1JfUFctaUlzeVpRNU03UkFQS3Axak10M3NlYzNORWZmd1lKQ2pZb1pLc2pOblJocXRPNHJKZ0F2djhoTldvdGtrX1pNNDliTlhmQmF5UUxSRExJWHg40gF8QVVfeXFMTWtXQWdMTG1UcVVYbUR3bWhYNFJuUWROcUVHT0tMeGMzQkRIUV91QnIybWZnWnZYdWFVZG5KblQ2QU1xbDd3RkZ5Sl9IVXYwbVRaTkl0amxtYUxUMC1HTHZpUmdxYlM3Ykt3VWNDM3ZuaVNoVmhFRTNUWTZULQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5",
         "source": "Google News",
-        "publishedAt": "2026-12-08T14:31:14Z",
+        "publishedAt": "2026-12-09T19:49:40Z",
         "image": null
+      },
+      {
+        "title": "Watch Live: Fed Chair Kevin Warsh Speaks on FOMC Interest-Rate Hike - WSJ",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5",
+        "source": "Google News",
+        "publishedAt": "2026-12-09T19:47:00Z",
+        "image": null
+      },
+      {
+        "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work - WSJ",
+        "description": "A top executive overseeing the U.S. food business is leaving the company",
+        "url": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-09T19:41:00Z",
+        "image": "https://images.wsj.net/im-03109696/social"
+      },
+      {
+        "title": "Supreme Court rules man can sue website for disclosing video-watching history - The Washington Post",
+        "description": "The Supreme Court unanimously sided with the man who had sued a website, alleging that it violated a privacy law.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-09T19:20:07Z",
+        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/P2ZN4I4FLE7TQIPRAK3SXLXOJU.JPG&w=1440"
+      },
+      {
+        "title": "SFO flight to Tokyo diverted 3 times, ends up in Alaska - SFGATE",
+        "description": "Passengers on a trip to Tokyo from San Francisco experienced a flight fiasco on Tuesday when a United Airlines aircraft mechanical issue sent them to Alaska.",
+        "url": "https://www.sfgate.com/travel/article/sfo-tokyo-diverted-alaska-22572945.php",
+        "source": "SFGate",
+        "publishedAt": "2026-12-09T19:18:57Z",
+        "image": "https://s.hdnux.com/photos/01/67/73/47/31439354/6/rawImage.jpg"
       }
     ],
     "sports": [
       {
-        "title": "Big Ten Announces Football All-Conference Teams and Individual Awards - Big Ten Conference",
-        "description": "ROSEMONT, Ill. - The Big Ten Conference announced its 2026 football All-Big Ten teams and individual award winners on Tuesday, live on the Big Ten Network’s “B1G Today” program. The full list of honorees can be found below.",
-        "url": "http://www.bigten.org/news/2026/12/8/big-ten-announces-football-all-conference-teams-and-individual-awards.aspx",
-        "source": "Bigten.org",
-        "publishedAt": "2026-12-08T18:28:59Z",
-        "image": "http://bigten.org/images/2026/12/8/PostSeasonAwardsFB.jpg?preset=large.storyimage"
+        "title": "Minor League Rule 5 Draft Results - MLB Trade Rumors",
+        "description": "The major league Rule 5 draft is not happening as scheduled but the minor league version still happened. Check out the results.",
+        "url": "https://www.mlbtraderumors.com/2026/12/minor-league-rule-5-draft-results.html",
+        "source": "MLB Trade Rumors",
+        "publishedAt": "2026-12-09T20:08:43Z",
+        "image": "https://cdn.mlbtraderumors.com/files/2026/12/Rule_5_draft_podium-1024x634.jpg"
       },
       {
-        "title": "NFL flag football stadium coming to former Lincoln Yards site - Crain's Chicago Business",
-        "description": "The proposal establishes Chicago as a national hub for flag football and adds to the evolving local sports development landscape.",
-        "url": "https://www.chicagobusiness.com/real-estate/commercial/ccb-premier-flag-football-stadium-chicago-20261208/",
-        "source": "Crain's Chicago Business",
-        "publishedAt": "2026-12-08T17:34:48Z",
-        "image": "https://www.chicagobusiness.com/resizer/v2/PXEEIXVWDZF7TAC5Z7OLAD5T3I.jpg?auth=77468dff7aff40c56d449aa72f6576b67e59fe0adce7ed11ee7881e6947dda6d&width=1200"
-      },
-      {
-        "title": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting - ESPN",
-        "description": "Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, Antonio Brown and Richard Sherman -- all first-time eligible players -- were among 25 former players who advanced in the Pro Football Hall of Fame's revamped voting process.",
-        "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
-        "source": "ESPN",
-        "publishedAt": "2026-12-08T17:00:00Z",
-        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2018%2F1218%2Fr479144_1296x729_16%2D9.jpg"
-      },
-      {
-        "title": "Why is Arch Manning in a sling? Should Texas fans be concerned ahead of College Football Playoff? - CBS Sports",
-        "description": "A photo of the Longhorns' standout QB is making the rounds on social media",
-        "url": "https://www.cbssports.com/college-football/news/arch-manning-sling-texas-concerned-college-football-playoff/",
-        "source": "CBS Sports",
-        "publishedAt": "2026-12-08T15:54:00Z",
-        "image": "https://sportshub.cbsistatic.com/i/r/2026/12/08/556c6fae-164a-4870-93cb-94d10925071b/thumbnail/1200x675/eb960d53b5963e37fe45cc4c0c0ee82a/arch.png"
-      },
-      {
-        "title": "2026 Fantasy Football Week 14 Defense (DST) Rankings and Streamers - NBC Sports",
-        "description": "Eric Samulski ranks all fantasy football defenses (DSTs) for Week 14 of the 2026 NFL season.",
-        "url": "https://www.nbcsports.com/fantasy/football/news/2026-fantasy-football-week-14-defense-dst-rankings-and-streamers",
+        "title": "NFL Week 14 playoff scenarios: 49ers can clinch NFC West, Bills can clinch playoff berth - NBC Sports",
+        "description": "No NFL team has clinched a spot in the playoffs yet, but by Sunday night, two teams can.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-week-14-playoff-scenarios-49ers-can-clinch-nfc-west-bills-can-clinch-playoff-berth",
         "source": "NBCSports.com",
-        "publishedAt": "2026-12-08T15:29:48Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8c65e62/2147483647/strip/true/crop/1920x1080+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F96%2F55%2F271e86c2411f8fa5c9718d922cc4%2Fbearsdefranks.jpg"
+        "publishedAt": "2026-12-09T19:28:51Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/4f2c7e7/2147483647/strip/true/crop/5616x3159+0+293/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa6%2Fbd%2F7bbe41834daeb89f8b87c124e59f%2F2295024305.jpg"
+      },
+      {
+        "title": "Chiefs-Bengals dominates the 1:00 p.m. ET Fox map - NBC Sports",
+        "description": "Last month, Fox had three straight Sunday windows.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-bengals-dominates-the-1-00-p-m-et-fox-map",
+        "source": "NBCSports.com",
+        "publishedAt": "2026-12-09T18:17:13Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/58fdd0a/2147483647/strip/true/crop/5072x2853+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2Fb7%2F2e7e8e354e40b3045aa18081a0f1%2F1460659354.jpg"
+      },
+      {
+        "title": "Michael Penix likely done for season with NFL career already at crossroads - New York Post",
+        "description": "Penix does not need surgery but will be out at least four weeks.",
+        "url": "https://nypost.com/2026/12/09/sports/michael-penix-likely-done-for-season-with-nfl-career-already-at-crossroads/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-09T18:11:15Z",
+        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-t0abejyje-1796838358061.jpg?quality=75&strip=all&1796820385&w=1200"
+      },
+      {
+        "title": "Jahmyr Gibbs won’t take part in walkthrough practice on Wednesday - NBC Sports",
+        "description": "The Lions said running back Jahmyr Gibbs could have returned to last Sunday's win over the Falcons after hurting his ankle, but they haven't made any determination on his status for this week's game against the Titans.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-wont-take-part-in-walkthrough-practice-on-wednesday",
+        "source": "NBCSports.com",
+        "publishedAt": "2026-12-09T17:29:43Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9ef7480/2147483647/strip/true/crop/7688x4325+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fb5%2F52f2f246485091396caf49c8a25c%2F2308209080.jpg"
       }
     ]
   }
