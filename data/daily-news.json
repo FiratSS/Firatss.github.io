@@ -1,130 +1,122 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "categories": {
     "technology": [
       {
-        "title": "Sources: Grand Theft Auto 6′ s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later - Kotaku",
-        "description": "The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources",
-        "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-        "source": "Kotaku",
-        "publishedAt": "2026-12-09T19:30:55Z",
-        "image": "https://kotaku.com/app/uploads/2026/01/gta6-1200x675.jpg"
+        "title": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries - Ars Technica",
+        "description": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "source": "Ars Technica",
+        "publishedAt": "2026-12-10T21:02:53Z",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg"
       },
       {
-        "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC - Gematsu",
-        "description": "Ska Studios and Devoured Studios have announced Salt and Sacrilege, the third entry in its millions-plus-selling Soulslike series. It will launch for PlayStation 5, Xbox Series, Switch 2, Switch, a…",
-        "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-        "source": "Gematsu",
-        "publishedAt": "2026-12-09T17:57:10Z",
-        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Salt-Sacrilege-Announce_12-09-26.jpg"
+        "title": "Gran Turismo 7 Update 1.73 Now Available: Full Spec IV Part 2 Patch Notes - GTPlanet",
+        "description": "Gran Turismo 7 update 1...",
+        "url": "https://www.gtplanet.net/gran-turismo-7-update-1-73-now-available-full-spec-iv-part-2-patch-notes-20261210/",
+        "source": "GTPlanet",
+        "publishedAt": "2026-12-10T20:53:08Z",
+        "image": "https://www.gtplanet.net/wp-content/uploads/2026/12/gt7-spec-4-part-2-update-173.jpg"
       },
       {
-        "title": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app - The Verge",
-        "description": "Microsoft is releasing a Windows app that has plenty of features for creating Xbox Dynamic Backgrounds.",
-        "url": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
-        "source": "The Verge",
-        "publishedAt": "2026-12-09T17:48:20Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1.-Dynamic-backgrounds-editor-0b78724e21f04a86abe8_a1effe.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+        "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App - Bloomberg",
+        "description": "Instinct, a buzzy personal AI assistant company that works inside of Apple Inc.’s iMessage, is expanding to its own standalone app for the first time — along with adding the capacity to support DoorDash, Fandango and operate inside Google’s Android messaging …",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-10T20:00:00Z",
+        "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0KuzUrMAUkE/v0/1200x800.jpg"
       },
       {
-        "title": "Morrowind Xbox achievements revealed as classic RPG gets 1,000 Gamerscore to earn - TrueAchievements",
-        "description": "The Elder Scrolls III: Morrowind now has Xbox achievements. Here is the full list of and what you'll need to do to unlock its 1,000 Gamerscore.",
-        "url": "https://www.trueachievements.com/news/morrowind-xbox-achievements",
-        "source": "TrueAchievements",
-        "publishedAt": "2026-12-09T17:37:30Z",
-        "image": "https://www.trueachievements.com/imgs/181707/morrowind-xbox-achievements-revealed-as-classic-rpg-gets-1000-gamerscore-to-earn.jpg"
+        "title": "BioShock Trilogy Upgraded with 4K, 60fps Boosts in New Legacy Versions - Push Square",
+        "description": "All three games updated and enhanced",
+        "url": "https://www.pushsquare.com/news/2026/12/bioshock-trilogy-upgraded-with-4k-60fps-boosts-in-new-legacy-versions",
+        "source": "Push Square",
+        "publishedAt": "2026-12-10T19:15:00Z",
+        "image": "https://images.pushsquare.com/e57eb204817b5/1280x720.jpg"
       },
       {
-        "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure - Cybersecurity Dive",
-        "description": "Hundreds of organizations are already impacted and researchers warn that secrets have been targeted for theft.",
-        "url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
-        "source": "Cybersecuritydive.com",
-        "publishedAt": "2026-12-09T16:59:34Z",
-        "image": "https://imgproxy.divecdn.com/TdkWLzuvSB73h9Jv5F_OjkCQ5UlMG_5OYasDVUHZY_A/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDIxMDMwODAzLmpwZw==.webp"
+        "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish - Polygon.com",
+        "description": "PS5 stats, alongside viral TikTok and Reddit posts show GTA 6 fans are refusing to leave a specific part of Rockstar's open-world game",
+        "url": "https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/",
+        "source": "Polygon",
+        "publishedAt": "2026-12-10T19:00:18Z",
+        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_lucia_lock_and_load_landscape-1.jpg?w=1600&h=900&fit=crop"
       }
     ],
     "business": [
       {
-        "title": "Dow drops 250 points after Fed forecasts two more hikes next year: Live updates - CNBC",
+        "title": "Fed warns AI cyberattacks are risk to financial system as states take unemployment systems offline - Fox News",
+        "description": "Federal Reserve Chair Kevin Warsh says bad actors could use artificial intelligence to disrupt the U.S. financial system after AI-driven cyberattacks hit unemployment insurance websites across at least 17 states.",
+        "url": "https://www.foxnews.com/live-news/ai-news-federal-reserve-nvidia-jensen-huang-12-10",
+        "source": "Fox News",
+        "publishedAt": "2026-12-10T21:47:13Z",
+        "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/ed52dbaa898bcb7ab14401a9bf1cfb3b.jpg"
+      },
+      {
+        "title": "Nvidia Stock Falls Anew After Disclosure Of Risks - Investor's Business Daily",
+        "description": "Nvidia stock remains in the doghouse despite the filing of a delayed financial report that made no changes to its Q3 numbers.",
+        "url": "https://www.investors.com/news/technology/nvidia-stock-falls-anew-after-disclosure-of-risks/",
+        "source": "Investor's Business Daily",
+        "publishedAt": "2026-12-10T21:22:00Z",
+        "image": "https://www.investors.com/wp-content/uploads/2026/12/stock-Nvidia-CEO-Jensen-Huang-panel-company.jpg"
+      },
+      {
+        "title": "Michigan auto industry under pressure from China, Southern states - CNBC",
+        "description": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+        "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-10T21:00:01Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108306590-1778705168667-gettyimages-2256139835-imgl6299_rolgkcn9.jpeg?v=1778705294&w=1920&h=1080"
+      },
+      {
+        "title": "NIH, Novo Nordisk announce study examining if weight loss drug ingredient can treat Long COVID - ABC News - Breaking News, Latest News and Videos",
         "description": null,
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5",
-        "source": "Google News",
-        "publishedAt": "2026-12-09T19:49:40Z",
+        "url": "https://abcnews.com/Health/nih-novo-nordisk-announce-study-examining-weight-loss/story?id\\\\u003d138820203",
+        "source": "Abcnews.com",
+        "publishedAt": "2026-12-10T20:52:11Z",
         "image": null
-      },
-      {
-        "title": "Watch Live: Fed Chair Kevin Warsh Speaks on FOMC Interest-Rate Hike - WSJ",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xOGJGRHBlR3l6cHd2MnlQLXFUbDV5d0t4VmNtSUpjS0h3dTNBNVU1Y1R2djZtaVY0YmdvT2tmRkk3bUpsaGk3VXY5OFZmM2pBWHJFNWw1azJNOWZFZ1FlWFZ1S3p2aHRjUG0zUlFCd0dPNXVnTGVieHdR?oc=5",
-        "source": "Google News",
-        "publishedAt": "2026-12-09T19:47:00Z",
-        "image": null
-      },
-      {
-        "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work - WSJ",
-        "description": "A top executive overseeing the U.S. food business is leaving the company",
-        "url": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-09T19:41:00Z",
-        "image": "https://images.wsj.net/im-03109696/social"
-      },
-      {
-        "title": "Supreme Court rules man can sue website for disclosing video-watching history - The Washington Post",
-        "description": "The Supreme Court unanimously sided with the man who had sued a website, alleging that it violated a privacy law.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-09T19:20:07Z",
-        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/P2ZN4I4FLE7TQIPRAK3SXLXOJU.JPG&w=1440"
-      },
-      {
-        "title": "SFO flight to Tokyo diverted 3 times, ends up in Alaska - SFGATE",
-        "description": "Passengers on a trip to Tokyo from San Francisco experienced a flight fiasco on Tuesday when a United Airlines aircraft mechanical issue sent them to Alaska.",
-        "url": "https://www.sfgate.com/travel/article/sfo-tokyo-diverted-alaska-22572945.php",
-        "source": "SFGate",
-        "publishedAt": "2026-12-09T19:18:57Z",
-        "image": "https://s.hdnux.com/photos/01/67/73/47/31439354/6/rawImage.jpg"
       }
     ],
     "sports": [
       {
-        "title": "Minor League Rule 5 Draft Results - MLB Trade Rumors",
-        "description": "The major league Rule 5 draft is not happening as scheduled but the minor league version still happened. Check out the results.",
-        "url": "https://www.mlbtraderumors.com/2026/12/minor-league-rule-5-draft-results.html",
-        "source": "MLB Trade Rumors",
-        "publishedAt": "2026-12-09T20:08:43Z",
-        "image": "https://cdn.mlbtraderumors.com/files/2026/12/Rule_5_draft_podium-1024x634.jpg"
+        "title": "Trump signs Ali Boxing Act, sets minimum earnings, benefits - ESPN",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDlGUnNnTjk3UXl5WTFlRmxNaVFHQ3hyT0FrZkliTkFLVnR5WThEVnR5SklEbjluX3Z5Mk5YanpkajhFOVBGTlFsOUV0UjBDNmtEVlBBTkhMVlhUazUtMTJQckx3X2hTVm42U0k5TjJhb1g1UHFiSzhLN2tWN1Z3cXFJYlpKaVI2VlpvaDZ3a00wYnRTZGFoZTItb0dmejF0S2c?oc=5",
+        "source": "Google News",
+        "publishedAt": "2026-12-10T22:02:00Z",
+        "image": null
       },
       {
-        "title": "NFL Week 14 playoff scenarios: 49ers can clinch NFC West, Bills can clinch playoff berth - NBC Sports",
-        "description": "No NFL team has clinched a spot in the playoffs yet, but by Sunday night, two teams can.",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-week-14-playoff-scenarios-49ers-can-clinch-nfc-west-bills-can-clinch-playoff-berth",
+        "title": "J.K. Dobbins says he did not engage in \"conduct detrimental\" to the Broncos - NBC Sports",
+        "description": "Running back J.K.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-says-he-did-not-engage-in-conduct-detrimental-to-the-broncos",
         "source": "NBCSports.com",
-        "publishedAt": "2026-12-09T19:28:51Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/4f2c7e7/2147483647/strip/true/crop/5616x3159+0+293/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa6%2Fbd%2F7bbe41834daeb89f8b87c124e59f%2F2295024305.jpg"
+        "publishedAt": "2026-12-10T21:42:54Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a701972/2147483647/strip/true/crop/5238x2946+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F08%2F1b%2Fab781f75424595e5f4efc24d9f29%2F2300554267.jpg"
       },
       {
-        "title": "Chiefs-Bengals dominates the 1:00 p.m. ET Fox map - NBC Sports",
-        "description": "Last month, Fox had three straight Sunday windows.",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-bengals-dominates-the-1-00-p-m-et-fox-map",
-        "source": "NBCSports.com",
-        "publishedAt": "2026-12-09T18:17:13Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/58fdd0a/2147483647/strip/true/crop/5072x2853+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F86%2Fb7%2F2e7e8e354e40b3045aa18081a0f1%2F1460659354.jpg"
+        "title": "'It Gets Ugly': Pair Of Analysts Don't Expect Steelers' Winning Ways To Continue Against Jaguars - Steelers Depot",
+        "description": "It feels like every game over the last few weeks has had massive stakes for the Pittsburgh Steelers. Their upcoming one against the Jacksonville Jaguars is no different. The Steelers will look to win all three games during a brutal stretch of AFC opponents be…",
+        "url": "https://steelersdepot.com/2026/12/it-gets-ugly-pair-of-analysts-dont-expect-steelers-winning-ways-to-continue-against-jaguars/",
+        "source": "Steelers Depot",
+        "publishedAt": "2026-12-10T21:35:10Z",
+        "image": "https://steelersdepot.com/wp-content/uploads/2026/12/Alex-Highsmith-upset2-1000x600.jpg"
       },
       {
-        "title": "Michael Penix likely done for season with NFL career already at crossroads - New York Post",
-        "description": "Penix does not need surgery but will be out at least four weeks.",
-        "url": "https://nypost.com/2026/12/09/sports/michael-penix-likely-done-for-season-with-nfl-career-already-at-crossroads/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-09T18:11:15Z",
-        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-t0abejyje-1796838358061.jpg?quality=75&strip=all&1796820385&w=1200"
+        "title": "Michigan hires Jake Dickert: Wolverines poach CFP-bound Wake Forest coach to replace Kyle Whittingham - CBS Sports",
+        "description": "The Wolverines are in line to land the Demon Deacons coach to take over for Kyle Whittingham",
+        "url": "https://www.cbssports.com/college-football/news/michigan-hires-jake-dickert-wolverines-football-coach-wake-forest/",
+        "source": "CBS Sports",
+        "publishedAt": "2026-12-10T21:19:00Z",
+        "image": "https://sportshub.cbsistatic.com/i/r/2026/12/10/4bd27019-6122-4bbd-a941-f1cfd41ad893/thumbnail/1200x675/f36296db726e77772c699eb81b6b79f3/jake-dickert-michigan.png"
       },
       {
-        "title": "Jahmyr Gibbs won’t take part in walkthrough practice on Wednesday - NBC Sports",
-        "description": "The Lions said running back Jahmyr Gibbs could have returned to last Sunday's win over the Falcons after hurting his ankle, but they haven't made any determination on his status for this week's game against the Titans.",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-wont-take-part-in-walkthrough-practice-on-wednesday",
-        "source": "NBCSports.com",
-        "publishedAt": "2026-12-09T17:29:43Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9ef7480/2147483647/strip/true/crop/7688x4325+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2Fb5%2F52f2f246485091396caf49c8a25c%2F2308209080.jpg"
+        "title": "Former UFC fighters and coach charged in fight fixing case - NBC News",
+        "description": "A federal grand jury has indicted multiple former UFC fighters, coaches and two men who allegedly run illegal gambling operations on allegations that they rigged fights so that they could place fraudulent bets for profit, according to federal prosecutors.",
+        "url": "https://www.nbcnews.com/sports/mixed-martial-arts/former-ufc-fighters-coach-charged-fight-fixing-case-rcna613925",
+        "source": "NBC News",
+        "publishedAt": "2026-12-10T20:30:12Z",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-Isaac-Dulgarian-ew-120p-bef4c8.jpg"
       }
     ]
   }
