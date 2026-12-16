@@ -1,130 +1,122 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "categories": {
     "technology": [
       {
-        "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation - Insider Gaming",
-        "description": "Battlestate Games is having maintenance issues with Escape from Tarkov, and the game is offline indefinitely.",
-        "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
-        "source": "Insider-gaming.com",
-        "publishedAt": "2026-12-13T21:56:23Z",
-        "image": "https://insider-gaming.com/wp-content/uploads/2026/12/tarkov-down.jpg"
+        "title": "Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life",
+        "description": "December game updates have arrived",
+        "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles",
+        "source": "Nintendo Life",
+        "publishedAt": "2026-12-15T01:15:00Z",
+        "image": "https://images.nintendolife.com/403982406ba9d/1280x720.jpg"
       },
       {
-        "title": "Exclusive | Inside NYC’s intimate hit play starring ‘The Gilded Age’ and ‘Gossip Girl’ actors where audience members are served soup - Page Six",
-        "description": "The play stars Taylor Trensch, who recently joined HBO’s “The Gilded Age,” and Adam Chanler-Berat, known for the “Gossip Girl” reboot.",
-        "url": "https://pagesix.com/2026/12/13/society/nycs-intimate-hit-play-starring-the-gilded-age-and-gossip-girl-actors-where-audience-members-are-served-soup/",
-        "source": "Page Six",
-        "publishedAt": "2026-12-13T21:08:00Z",
-        "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/newspress-collage-1kxdlfwkk-1797014521099.jpg?quality=75&strip=all&1796996689&w=1200"
+        "title": "Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process - IGN",
+        "description": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
+        "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+        "source": "IGN",
+        "publishedAt": "2026-12-15T00:17:05Z",
+        "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80"
       },
       {
-        "title": "Super Metroid Remastered on PC with Dynamic Lighting and Shadows, 3D Effects, QoL Improvements, and More - DSOGaming",
-        "description": null,
-        "url": "https://www.dsogaming.com/news/super-metroid-remastered-on-pc-with-dynamic-lighting-and-shadows-3d-effects-qol-improvements-and-more/",
-        "source": "DSOGaming",
-        "publishedAt": "2026-12-13T21:06:05Z",
-        "image": null
+        "title": "Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds - TechPowerUp",
+        "description": "It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust, and it now boots in under two seconds while using 70% less…",
+        "url": "https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds",
+        "source": "Techpowerup.com",
+        "publishedAt": "2026-12-14T23:06:01Z",
+        "image": "https://www.techpowerup.com/img/rR4Ii3UgD2WJ29PQ.jpg"
       },
       {
-        "title": "Duos ZB Reload Cash Cup in NA West: Event 1 Event 1 Round 1 - Fortnite Tracker",
-        "description": null,
-        "url": "https://fortnitetracker.com/events/epicgames_S44_ReloadZBDuosCashCup_NAW?window\\\\u003dS44_ReloadZBDuosCashCup_Event1Round1_NAW",
-        "source": "Fortnite Tracker",
-        "publishedAt": "2026-12-13T18:54:17Z",
-        "image": null
+        "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash - 404 Media",
+        "description": "Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features’ rollout.",
+        "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+        "source": "404media.co",
+        "publishedAt": "2026-12-14T21:28:23Z",
+        "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/07-2.jpg"
       },
       {
-        "title": "Sunday Preview – Astartes II is nearly here! - Warhammer Community",
-        "description": "Get your popcorn ready for the latest awesome Warhammer animation.",
-        "url": "https://www.warhammer-community.com/articles/uvazep7u/sunday-preview-astartes-ii-is-nearly-here",
-        "source": "Warhammer-community.com",
-        "publishedAt": "2026-12-13T17:56:04Z",
-        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/sundaypreview-dec13-2-share-p7zx1thocm.jpg"
+        "title": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw - Politico",
+        "description": "New research found that Chinese-speaking hackers exploited the NemesIIS vulnerability in Microsoft’s .NET software framework to target agencies with critical national security functions.",
+        "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
+        "source": "Politico",
+        "publishedAt": "2026-12-14T21:23:00Z",
+        "image": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F97%2F94%2F2711b1d149fdb993c26c3adfeb8d%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2308310918"
       }
     ],
     "business": [
       {
-        "title": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record - 24/7 Wall St.",
-        "description": "Steve Ballmer bought 945,000 Microsoft shares on margin in 1989, when he was 33 and the stock had lost 27% in a month. They would be worth about $60 billion at Friday's close. The same loan taken out in February 2000 would have hit the forced-sale line in thr…",
-        "url": "https://247wallst.com/investing/2026/12/13/steve-ballmer-borrowed-to-buy-46-million-of-microsoft-stock-at-33-after-a-27-fall-in-1989-those-shares-would-be-worth-about-60-billion-today-and-microsoft-just-fell-21-from-its-record/",
-        "source": "24/7 Wall St.",
-        "publishedAt": "2026-12-13T22:23:00Z",
-        "image": "https://247wallst.com/wp-content/uploads/2021/06/imageForEntry1-8k4.jpg"
+        "title": "Georgia agriculture department says it will not enforce federal hemp ban - The Atlanta Journal-Constitution",
+        "description": "The Georgia Department of Agriculture said it will continue to administer and enforce its less restrictive state hemp laws after federal ban goes into effect.",
+        "url": "https://www.ajc.com/business/2026/12/georgia-agriculture-dept-not-enforcing-federal-hemp-ban/",
+        "source": "Atlanta Journal Constitution",
+        "publishedAt": "2026-12-15T00:31:23Z",
+        "image": "https://images.ajc.com/resizer/v2/25YH4FVI7BC2ZEDK6IVSUGN4FI.JPG?auth=87a8dd6721c36fdfce04c0783f930d5719b7b1c66ac2736e89dee17c34472070&width=1200&height=630&smart=true"
       },
       {
-        "title": "Inside LLBean’s $50M Maine flagship makeover and ‘experiential’ retail bet - Fox Business",
-        "description": "After a $50 million renovation, L.L.Bean CEO Greg Elder spoke to FOX Business how the brand turned its Freeport flagship into a more immersive destination while expanding south.",
-        "url": "https://www.foxbusiness.com/lifestyle/inside-l-l-beans-50m-maine-flagship-makeover-experiential-retail-bet",
-        "source": "Fox Business",
-        "publishedAt": "2026-12-13T21:47:15Z",
-        "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/ll-bean-trout-pond-flagship.jpg?ve=1&tl=1"
+        "title": "ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand - Yahoo Finance",
+        "description": "The debt-fueled hyperscaler company’s operating cash flow rose 210% to $6.4 billion in the quarter, but free cash flow was negative $24.4 billion after CapEx of roughly $31 billion.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG",
+        "source": "Stocktwits.com",
+        "publishedAt": "2026-12-15T00:07:00Z",
+        "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2234666246_5f7b2bda7e.jpg"
       },
       {
-        "title": "18 Food Habits From \"Back In The Day\" That Are Unheard Of Today - BuzzFeed",
-        "description": "\"Growing up in the 1950s and 1960s in Brooklyn, we NEVER did this.\"",
-        "url": "https://www.buzzfeed.com/claudiasantos/food-dining-habits-60s-70s-80s-fs3",
-        "source": "Buzzfeed",
-        "publishedAt": "2026-12-13T20:31:02Z",
-        "image": "https://img.buzzfeed.com/buzzfeed-static/static/2025-03/14/18/thumb/lV9aznMxM.jpg?crop=1250:654;0,46%26downsize=1250:*"
+        "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It - WIRED",
+        "description": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
+        "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+        "source": "Wired",
+        "publishedAt": "2026-12-14T23:36:00Z",
+        "image": "https://media.wired.com/photos/6b2060bcccf851cd388bb2ef/191:100/w_1280,c_limit/Chipotle-Has-New-Grills-Business-173671209.jpg"
       },
       {
-        "title": "AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion - WSJ",
-        "description": "Rhythm specializes in treatments for metabolic conditions and severe obesity",
-        "url": "https://www.wsj.com/health/pharma/astrazeneca-nears-rhythm-deal-that-could-top-10-5-billion-29877e77",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-13T20:29:00Z",
-        "image": "https://images.wsj.net/im-64391197/social"
-      },
-      {
-        "title": "Woman’s dream cruise from LA to Hawaii descends into nightmare — as she shares video inside her cabin - New York Post",
-        "description": "A woman cruising from LA to Hawaii on Princess cruises reveals the horrendous noise she’s forced to listen to every time the ship rolls to one side. She said “What we didn’t anticipate was extremel…",
-        "url": "https://nypost.com/2026/12/13/us-news/womans-dream-cruise-from-la-to-hawaii-descends-into-nightmare/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-13T20:20:00Z",
-        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152054898.jpg?quality=75&strip=all&w=1200"
+        "title": "AI Boom Turns the US Currency Into 'Technodollar' With New Risks - Bloomberg",
+        "description": "Asia’s AI riches are creating a modern-day equivalent of the petrodollar — and a potential source of trouble for the US currency.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-14T23:30:00Z",
+        "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ir81hWF1Bka0/v1/1200x800.jpg"
       }
     ],
     "sports": [
       {
-        "title": "Giants vs. Seahawks score, live updates: JJ McCarthy, Sam Darnold meet in NFC battle in Week 14 - Yahoo Sports",
-        "description": "The Seahawks dominated the Giants, helping Seattle's playoff cause, behind Jaxon Smith-Njigba's three-TD effort.",
-        "url": "https://sports.yahoo.com/nfl/live/giants-seahawks-score-live-updates-week-14-highlights-stats-202757022.html",
-        "source": "Yahoo Entertainment",
-        "publishedAt": "2026-12-14T00:35:00Z",
-        "image": "https://s.yimg.com/lo/mysterio/api/6cc2f7386b50f7322c2e85118bf36a66ae64534a4b0a95bd3dc2942f76c63fef/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0b0dba2e-1a42-4e98-99bd-835f95e75398"
+        "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season - ESPN",
+        "description": "Spectrum SportsNet, the Lakers' regional sports television network provider contracted to carry the team's games through 2031-32, informed the franchise Monday it will shutter its operation after this season, a network spokesperson confirmed to ESPN.",
+        "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
+        "source": "ESPN",
+        "publishedAt": "2026-12-15T01:33:00Z",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760136_1296x729_16%2D9.jpg"
       },
       {
-        "title": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker - CBS Sports",
-        "description": "Live NFL scores at CBSSports.com. Check out the NFL scoreboard, box scores, expert picks and game recaps.",
-        "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_ATL@CLE/",
+        "title": "Source: Patriots releasing DL Christian Barmore amid disappointing season - Boston Herald",
+        "description": "The Patriots just cut one of their longest-tenured players.",
+        "url": "https://www.bostonherald.com/2026/12/14/source-patriots-releasing-dl-christian-barmore-amid-disappointing-season/",
+        "source": "Boston Herald",
+        "publishedAt": "2026-12-15T00:45:00Z",
+        "image": "https://www.bostonherald.com/wp-content/uploads/2026/12/AP26285462555460.jpg?w=6987&h=4658"
+      },
+      {
+        "title": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026 - CBS Sports",
+        "description": "Moore, who put off the draft a year ago but suffered a gruesome concussion in September and missed the rest of the year, is returning to run new OC Chip Kelly's offense next season",
+        "url": "https://www.cbssports.com/college-football/news/dante-moore-returning-to-oregon-2027-nfl-draft/",
         "source": "CBS Sports",
-        "publishedAt": "2026-12-14T00:12:44Z",
-        "image": "https://sportsfly.cbsistatic.com/fly-929/bundles/sportsmediacss/images/fantasy/default-article-image-large.png"
+        "publishedAt": "2026-12-15T00:02:00Z",
+        "image": "https://sportshub.cbsistatic.com/i/r/2026/12/14/6481a985-00d7-462f-8e27-12f367d37795/thumbnail/1200x675/6af795d27c20d41624a5c9b8fc3ea07c/gettyimages-2296004826-2.jpg"
       },
       {
-        "title": "New Orleans Saints vs. Carolina Panthers Live Score and Stats - December 13, 2026 Gametracker - CBS Sports",
-        "description": "Live NFL scores at CBSSports.com. Check out the NFL scoreboard, box scores, expert picks and game recaps.",
-        "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_NO@CAR/",
-        "source": "CBS Sports",
-        "publishedAt": "2026-12-13T23:47:48Z",
-        "image": "https://sportsfly.cbsistatic.com/fly-929/bundles/sportsmediacss/images/fantasy/default-article-image-large.png"
+        "title": "Eagles’ chief medical officer Arsh Dhanota takes leave from team - NBC Sports",
+        "description": "With the NFL and NFL Players Association embarking on an investigation of the medical care and treatment provided to Eagles quarterback Jalen Hurts in October, news has emerged that the Eagles' chief medical officer, Arsh Dhanota, has taken personal leave fro…",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-chief-medical-officer-arsh-dhanota-takes-leave-from-team",
+        "source": "NBCSports.com",
+        "publishedAt": "2026-12-14T23:37:30Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/50d79f7/2147483647/strip/true/crop/5508x3098+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F79%2Fcd%2F332a6eba470da8b10ca7ad74b214%2F2303886190.jpg"
       },
       {
-        "title": "HIGHLIGHT: Dillon Thieneman pressures Kyle McCord to force fourth-down stop - Chicago Bears",
-        "description": "<p>The Dolphins turn the ball over on downs after Kyle McCord's fourth-down incompletion, which was forced by presure from Bears rookie safety Dillon Thieneman.</p>",
-        "url": "https://www.chicagobears.com/video/highlight-dillon-thieneman-pressures-kyle-mccord-to-force-fourth-down-stop",
-        "source": "ChicagoBears.com",
-        "publishedAt": "2026-12-13T23:46:05Z",
-        "image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bears/xhxoskdjge21frozqjwm"
-      },
-      {
-        "title": "Penn State Ends Nebraska's Perfect Season with a Five-Set Upset - Sports Illustrated",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1RkMGN4ZFVsUHY0QllyODE2bFowT1J0UjRpcEVnaVZYWlJHc19MaEoydlBOSUhxQkhrWHV1amV1Qm1ya0RpWi1LbDU1d0RRSGhONU9NMFk4ajlvMU05SWpxeGxyWmliSHhBTHhPSm9Rc0k1aFNzYXJsSGZoM0pic2VueXQ3RXJYX0tnTTVkY1ZFbG94TmQ2dkhfeTgyWGJXZEd5aWszZkh0RHUtRGc5dFZsVDNxUQ?oc=5",
-        "source": "Google News",
-        "publishedAt": "2026-12-13T23:19:09Z",
-        "image": null
+        "title": "Sources: Duke's Cameron Indoor early favorite to host '27 NBA Cup final - ESPN",
+        "description": "Duke's Cameron Indoor Stadium sits at the top of the NBA's list of prospective venues for the 2027 NBA Cup final, sources told ESPN's Shams Charania.",
+        "url": "https://www.espn.com/nba/story/_/id/50783889/cameron-indoor-early-fave-host-27-nba-cup-final",
+        "source": "ESPN",
+        "publishedAt": "2026-12-14T23:28:00Z",
+        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758377_608x342_16%2D9.jpg"
       }
     ]
   }
