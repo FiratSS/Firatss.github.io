@@ -3,120 +3,112 @@
   "categories": {
     "technology": [
       {
-        "title": "Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life",
-        "description": "December game updates have arrived",
-        "url": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles",
+        "title": "ESO Director's 2026 End-of-Year Letter - elderscrollsonline.com",
+        "description": null,
+        "url": "https://www.elderscrollsonline.com/en-us/agegate",
+        "source": "Elderscrollsonline.com",
+        "publishedAt": "2026-12-15T15:09:36Z",
+        "image": null
+      },
+      {
+        "title": "Astartes II ready to make its debut on Warhammer TV - Warhammer Community",
+        "description": "The action-packed Warhammer 40,000 animation Astartes II is released this week!",
+        "url": "https://www.warhammer-community.com/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv",
+        "source": "Warhammer-community.com",
+        "publishedAt": "2026-12-15T14:35:09Z",
+        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-2-share-xyac4omivd.jpg"
+      },
+      {
+        "title": "Nintendo Today! App Is Getting A Huge Refresh Later This Week - Nintendo Life",
+        "description": null,
+        "url": "https://www.nintendolife.com/news/2026/12/nintendo-today-app-is-getting-a-huge-refresh-later-this-week",
         "source": "Nintendo Life",
-        "publishedAt": "2026-12-15T01:15:00Z",
-        "image": "https://images.nintendolife.com/403982406ba9d/1280x720.jpg"
+        "publishedAt": "2026-12-15T14:30:00Z",
+        "image": null
       },
       {
-        "title": "Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process - IGN",
-        "description": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
-        "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
-        "source": "IGN",
-        "publishedAt": "2026-12-15T00:17:05Z",
-        "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80"
-      },
-      {
-        "title": "Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds - TechPowerUp",
-        "description": "It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust, and it now boots in under two seconds while using 70% less…",
-        "url": "https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds",
-        "source": "Techpowerup.com",
-        "publishedAt": "2026-12-14T23:06:01Z",
-        "image": "https://www.techpowerup.com/img/rR4Ii3UgD2WJ29PQ.jpg"
-      },
-      {
-        "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash - 404 Media",
-        "description": "Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features’ rollout.",
-        "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
-        "source": "404media.co",
-        "publishedAt": "2026-12-14T21:28:23Z",
-        "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/07-2.jpg"
-      },
-      {
-        "title": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw - Politico",
-        "description": "New research found that Chinese-speaking hackers exploited the NemesIIS vulnerability in Microsoft’s .NET software framework to target agencies with critical national security functions.",
-        "url": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254",
-        "source": "Politico",
-        "publishedAt": "2026-12-14T21:23:00Z",
-        "image": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F97%2F94%2F2711b1d149fdb993c26c3adfeb8d%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2308310918"
+        "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3 - 9to5Mac",
+        "description": "The redesigned Health app is one of the most significant changes in iOS 27.3, and it includes a longevity feature...",
+        "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/",
+        "source": "9to5Mac",
+        "publishedAt": "2026-12-15T13:30:00Z",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Health-age-test.jpeg?quality=82&strip=all&resize=1200,628"
       }
     ],
     "business": [
       {
-        "title": "Georgia agriculture department says it will not enforce federal hemp ban - The Atlanta Journal-Constitution",
-        "description": "The Georgia Department of Agriculture said it will continue to administer and enforce its less restrictive state hemp laws after federal ban goes into effect.",
-        "url": "https://www.ajc.com/business/2026/12/georgia-agriculture-dept-not-enforcing-federal-hemp-ban/",
-        "source": "Atlanta Journal Constitution",
-        "publishedAt": "2026-12-15T00:31:23Z",
-        "image": "https://images.ajc.com/resizer/v2/25YH4FVI7BC2ZEDK6IVSUGN4FI.JPG?auth=87a8dd6721c36fdfce04c0783f930d5719b7b1c66ac2736e89dee17c34472070&width=1200&height=630&smart=true"
+        "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion - CNBC",
+        "description": null,
+        "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-15T16:13:49Z",
+        "image": null
       },
       {
-        "title": "ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand - Yahoo Finance",
-        "description": "The debt-fueled hyperscaler company’s operating cash flow rose 210% to $6.4 billion in the quarter, but free cash flow was negative $24.4 billion after CapEx of roughly $31 billion.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG",
-        "source": "Stocktwits.com",
-        "publishedAt": "2026-12-15T00:07:00Z",
-        "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2234666246_5f7b2bda7e.jpg"
+        "title": "OpenAI’s Sam Altman and Greg Brockman make the rounds in Washington - Politico",
+        "description": "Their lobbying offensive is intended to urge lawmakers to take AI regulation more seriously.",
+        "url": "https://www.politico.com/live-updates/2026/12/15/congress/openai-sam-altman-greg-brockman-washington-01211465",
+        "source": "Politico",
+        "publishedAt": "2026-12-15T15:16:50Z",
+        "image": "https://www.politico.com/dims4/default/5c72ee5/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2F60%2F62%2F89bf45e04fb6a0120b6036262b75%2Fg2-summit-trump-2942.jpg"
       },
       {
-        "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It - WIRED",
-        "description": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
-        "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
-        "source": "Wired",
-        "publishedAt": "2026-12-14T23:36:00Z",
-        "image": "https://media.wired.com/photos/6b2060bcccf851cd388bb2ef/191:100/w_1280,c_limit/Chipotle-Has-New-Grills-Business-173671209.jpg"
+        "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
+        "description": "US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected.",
+        "url": "https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html",
+        "source": "Yahoo Entertainment",
+        "publishedAt": "2026-12-15T14:34:50Z",
+        "image": "https://s.yimg.com/lo/mysterio/api/bea19af72c9d4950463ffaf0446af3f59dfdac81e1a29fea6070e0b9240c6ff8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F11acef9c-20b3-4109-a822-2ae560c9d0ee"
       },
       {
-        "title": "AI Boom Turns the US Currency Into 'Technodollar' With New Risks - Bloomberg",
-        "description": "Asia’s AI riches are creating a modern-day equivalent of the petrodollar — and a potential source of trouble for the US currency.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-14T23:30:00Z",
-        "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ir81hWF1Bka0/v1/1200x800.jpg"
+        "title": "Stock Market Today: Dow, Nasdaq Futures Rise; Oracle Earnings in Focus— Live Updates - WSJ",
+        "description": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-15T14:29:00Z",
+        "image": "https://images.wsj.net/im-925349/social"
       }
     ],
     "sports": [
       {
-        "title": "Spectrum SportsNet plans to shut down, sever contract with Lakers after season - ESPN",
-        "description": "Spectrum SportsNet, the Lakers' regional sports television network provider contracted to carry the team's games through 2031-32, informed the franchise Monday it will shutter its operation after this season, a network spokesperson confirmed to ESPN.",
-        "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season",
-        "source": "ESPN",
-        "publishedAt": "2026-12-15T01:33:00Z",
-        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1215%2Fr1760136_1296x729_16%2D9.jpg"
+        "title": "Brisbane 2032 Olympic sports programme: IOC Executive Board confirms disciplines recommended for inclusion and those requiring further evaluation - Olympics",
+        "description": null,
+        "url": "https://www.olympics.com/ioc/news/brisbane-2032-olympic-sports-programme-ioc-executive-board-confirms-disciplines-recommended-for-inclusion-and-those-requiring-further-evaluation",
+        "source": "Olympics.com",
+        "publishedAt": "2026-12-15T15:47:42Z",
+        "image": null
       },
       {
-        "title": "Source: Patriots releasing DL Christian Barmore amid disappointing season - Boston Herald",
-        "description": "The Patriots just cut one of their longest-tenured players.",
-        "url": "https://www.bostonherald.com/2026/12/14/source-patriots-releasing-dl-christian-barmore-amid-disappointing-season/",
-        "source": "Boston Herald",
-        "publishedAt": "2026-12-15T00:45:00Z",
-        "image": "https://www.bostonherald.com/wp-content/uploads/2026/12/AP26285462555460.jpg?w=6987&h=4658"
-      },
-      {
-        "title": "Dante Moore returning to Oregon: Ducks QB spurns NFL Draft again after injury-shortened 2026 - CBS Sports",
-        "description": "Moore, who put off the draft a year ago but suffered a gruesome concussion in September and missed the rest of the year, is returning to run new OC Chip Kelly's offense next season",
-        "url": "https://www.cbssports.com/college-football/news/dante-moore-returning-to-oregon-2027-nfl-draft/",
-        "source": "CBS Sports",
-        "publishedAt": "2026-12-15T00:02:00Z",
-        "image": "https://sportshub.cbsistatic.com/i/r/2026/12/14/6481a985-00d7-462f-8e27-12f367d37795/thumbnail/1200x675/6af795d27c20d41624a5c9b8fc3ea07c/gettyimages-2296004826-2.jpg"
-      },
-      {
-        "title": "Eagles’ chief medical officer Arsh Dhanota takes leave from team - NBC Sports",
-        "description": "With the NFL and NFL Players Association embarking on an investigation of the medical care and treatment provided to Eagles quarterback Jalen Hurts in October, news has emerged that the Eagles' chief medical officer, Arsh Dhanota, has taken personal leave fro…",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-chief-medical-officer-arsh-dhanota-takes-leave-from-team",
+        "title": "Bucky Irving hints that he’s thinking about retirement - NBC Sports",
+        "description": "Buccaneers running back Bucky Irving is 24 years old and having his best season in his third year in the NFL, but he hinted in social media posts this morning that he is thinking of retiring.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-hints-that-hes-thinking-about-retirement",
         "source": "NBCSports.com",
-        "publishedAt": "2026-12-14T23:37:30Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/50d79f7/2147483647/strip/true/crop/5508x3098+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F79%2Fcd%2F332a6eba470da8b10ca7ad74b214%2F2303886190.jpg"
+        "publishedAt": "2026-12-15T15:20:58Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/e5be452/2147483647/strip/true/crop/6586x3705+0+343/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2F8d%2F6d8612384f4c93ab2d183896207b%2F2309891831.jpg"
       },
       {
-        "title": "Sources: Duke's Cameron Indoor early favorite to host '27 NBA Cup final - ESPN",
-        "description": "Duke's Cameron Indoor Stadium sits at the top of the NBA's list of prospective venues for the 2027 NBA Cup final, sources told ESPN's Shams Charania.",
-        "url": "https://www.espn.com/nba/story/_/id/50783889/cameron-indoor-early-fave-host-27-nba-cup-final",
+        "title": "Messi sends 'big hug and thank you' after winning 3rd straight MVP award - ESPN",
+        "description": "Inter Miami CF star Lionel Messi was named MLS MVP for 2026 on Tuesday, becoming the first player in league history to win the award in three consecutive seasons.",
+        "url": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp",
         "source": "ESPN",
-        "publishedAt": "2026-12-14T23:28:00Z",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758377_608x342_16%2D9.jpg"
+        "publishedAt": "2026-12-15T15:00:00Z",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1019%2Fr1733003_1296x729_16%2D9.jpg"
+      },
+      {
+        "title": "Minnesota’s 3M Open is about to become a much bigger deal on the PGA Tour - Bring Me The News",
+        "description": null,
+        "url": "https://bringmethenews.com/minnesota-sports/minnesotas-3m-open-is-about-to-become-a-much-bigger-deal-on-the-pga-tour",
+        "source": "Bring Me The News",
+        "publishedAt": "2026-12-15T14:54:28Z",
+        "image": null
+      },
+      {
+        "title": "Anthony Davis trade rumors: 76ers a 'team to watch' for star big, so how could they reunite him with LeBron? - CBS Sports",
+        "description": "Does a Wizards-Sixers trade make sense for either side? Both? What could it look like?",
+        "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-rumors-wizards-76ers-lebron-james/",
+        "source": "CBS Sports",
+        "publishedAt": "2026-12-15T14:50:00Z",
+        "image": "https://sportshub.cbsistatic.com/i/r/2026/12/15/63ba4efd-21dd-4135-b156-d58394f2a0c9/thumbnail/1200x675/e0ef557e93a26c06d55869fd632fa9e9/ad-getty.png"
       }
     ]
   }
