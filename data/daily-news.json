@@ -1,122 +1,130 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "categories": {
     "technology": [
       {
-        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
-        "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-        "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-19T09:46:52Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080"
+        "title": "Column | 4 surprisingly hopeful things we learned about the brain this year - The Washington Post",
+        "description": "As a former neuroscientist, I was encouraged by discoveries that show how our brains can adapt and recover.",
+        "url": "https://www.washingtonpost.com/wellness/2026/12/20/4-surprisingly-hopeful-things-we-learned-about-brain-this-year/",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-20T10:34:52Z",
+        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/RXIM2EOC6VABZDN5UODQEKICJQ.jpg&w=1440"
       },
       {
-        "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola! - Pokémon GO",
+        "title": "Retro Recap: Phantasy Star, Ridge Racer & DOOM - All The Classic Gaming News From The Past Week - Time Extension",
         "description": null,
-        "url": "https://pokemongo.com/news/type-null-and-silvally",
-        "source": "Pokemongo.com",
-        "publishedAt": "2026-12-19T00:29:01Z",
-        "image": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ"
+        "url": "https://www.timeextension.com/features/retro-recap-phantasy-star-ridge-racer-and-doom-all-the-classic-gaming-news-from-the-past-week",
+        "source": "Timeextension.com",
+        "publishedAt": "2026-12-20T10:00:00Z",
+        "image": null
       },
       {
-        "title": "Linux app support fixes one of the Googlebooks’ biggest problems - The Verge",
-        "description": "Apps Lab fixes a couple of the biggest issues with the Googlebooks, including allowing you to run the full desktop version of Chrome.",
-        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-        "source": "The Verge",
-        "publishedAt": "2026-12-18T23:47:42Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200"
+        "title": "Xbox gets seven new games next week, including Warhounds - TrueAchievements",
+        "description": "Next week, Warhounds, Cast n Chill, Gold Mining Simulator - Definitive Edition, and four more new games launch across Xbox consoles and Xbox PC.",
+        "url": "https://www.trueachievements.com/news/new-xbox-games-december-21",
+        "source": "TrueAchievements",
+        "publishedAt": "2026-12-20T09:04:23Z",
+        "image": "https://www.trueachievements.com/imgs/182091/xbox-gets-seven-new-games-next-week-including-warhounds.jpg"
       },
       {
-        "title": "GTA 6′ s Rubber-Banding Problem Has Ruined Racing For Me - Kotaku",
-        "description": "Rockstar auto-know better, but GTA 6’s races suck",
-        "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
-        "source": "Kotaku",
-        "publishedAt": "2026-12-18T23:00:46Z",
-        "image": "https://kotaku.com/app/uploads/2026/08/large.jpg"
+        "title": "Final Fantasy Embarks on Journey With Kentucky Fried Chicken - Anime News Network",
+        "description": "Not made with real Chocobo // Kentucky Fried Chicken Japan (KFC) and massively popular video game series Final Fantasy announced a collaboration on Friday....",
+        "url": "https://www.animenewsnetwork.com/interest/2026-12-19/final-fantasy-embarks-on-journey-with-kentucky-fried-chicken/.245019",
+        "source": "Anime News Network",
+        "publishedAt": "2026-12-20T04:30:00Z",
+        "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/interest.3/245019/ff-kfc-2026.jpg"
+      },
+      {
+        "title": "We Asked Pro Painters How to Get Neater Edges With a Roller—Here’s How They Use Painter’s Tape - The Spruce",
+        "description": "Professional painters share how painter’s tape on a roller, proper taping, and angled brushwork can help create cleaner paint edges.",
+        "url": "https://www.thespruce.com/how-to-use-painters-tape-on-a-roller-12363640",
+        "source": "Thespruce.com",
+        "publishedAt": "2026-12-20T03:43:00Z",
+        "image": "https://www.thespruce.com/thmb/LFgbonaYvr-PqjpX2umhJPacTeQ=/2124x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1352062298-f2d8265d18184330ab2f0a8da046012e.jpg"
       }
     ],
     "business": [
       {
-        "title": "Column | 3 smart moves to copy from Warren Buffett’s $160 billion will - The Washington Post",
-        "description": "The surprisingly simple way Buffett wanted his wife’s $100 million invested.",
-        "url": "https://www.washingtonpost.com/business/2026/12/19/here-are-3-things-copy-warren-buffetts-160-billion-will/",
+        "title": "Amazon’s Super Sunday sale: 18 of the best deals from Apple, Yeti, Ugg, Ninja, Columbia and more up to 50% off - Yahoo",
+        "description": "Spotted: An adorable Lego build, snuggly Ugg throw and more gift-worthy markdowns that should arrive in time.",
+        "url": "https://shopping.yahoo.com/deals/article/amazons-super-sunday-sale-18-of-the-best-deals-from-apple-yeti-ugg-ninja-columbia-and-more-up-to-50-off-130905727.html",
+        "source": "Yahoo Entertainment",
+        "publishedAt": "2026-12-20T13:04:10Z",
+        "image": "https://s.yimg.com/lo/mysterio/api/b535a46e8ac65882cbac86b7b442de420a4a34b45de61fd75e18982c142b40a8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Feffccca5-35f5-44bd-bf65-d00dc37fbe6a"
+      },
+      {
+        "title": "Roads closed, subways backed up after Brooklyn sinkhole leaves building 'off center' - Gothamist",
+        "description": "Dozens were evacuated and subway service saw severe delays and suspensions",
+        "url": "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
+        "source": "Gothamist",
+        "publishedAt": "2026-12-20T13:00:00Z",
+        "image": "https://api-prod.gothamist.com/images/362989/fill-1200x650|format-webp|webpquality-85/"
+      },
+      {
+        "title": "Trump’s son and daughter-in-law pitched this gold dealer. The SEC says it misled retirees. - The Washington Post",
+        "description": "In an agreement former SEC attorneys called unusual, Goldco and its executives would pay $6.1 million in penalties, with none of the money going to investors.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/20/trump-promoted-gold-dealer-goldco-reaches-61-million-sec-deal/",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-19T10:02:31Z",
-        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/346HI6F6XBDX3KD7XYQM3FXPJE.jpg&w=1440"
+        "publishedAt": "2026-12-20T12:33:04Z",
+        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/VRS6UWTQADCMZS6UWGOIJ6CDEA.jpg&w=1440"
       },
       {
-        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
-        "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "source": "NPR",
-        "publishedAt": "2026-12-19T10:00:00Z",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png"
+        "title": "CEO SUNDAY: How Warby Parker’s Neil Blumenthal is leading the company into the smart-glasses era - Fox Business",
+        "description": "From donating 25 million pairs to launching AI smart glasses, Neil Blumenthal shares why Warby Parker’s next chapter still comes down to the details.",
+        "url": "https://www.foxbusiness.com/retail/ceo-sunday-how-warby-parkers-neil-blumenthal-leading-company-smart-glasses-era",
+        "source": "Fox Business",
+        "publishedAt": "2026-12-20T12:00:00Z",
+        "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/neil-blumenthal-ceo-warby-parker-2.jpg?ve=1&tl=1"
       },
       {
-        "title": "Vaccine shows promise in treating bladder cancer, developers say - The Washington Post",
-        "description": "Moderna and Merck said the encouraging findings came from an interim analysis of an early-stage clinical trial that is still underway.",
-        "url": "https://www.washingtonpost.com/health/2026/12/18/vaccine-shows-promise-treating-bladder-cancer-developers-say/",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-19T07:06:28Z",
-        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FYACITID25AI63O4X6R6UORTLTI_size-normalized.jpg&w=1200"
-      },
-      {
-        "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay - CNBC",
-        "description": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-        "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-19T06:00:01Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108574505-1797596390656-gettyimages-2160675715-vcg111505643036.jpeg?v=1797596564&w=1920&h=1080"
-      },
-      {
-        "title": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores - AP News",
-        "description": "NeeDoh squishies are high on many Christmas wish lists for the second year in a row. Industry experts say that kind of staying power is unusual for a trendy toy. Demand for the colorful brand of squeezable, stretchy and collectible cubes, balls and other shap…",
-        "url": "https://apnews.com/article/needoh-squishies-toy-stores-holiday-gifts-7a6a11365db27c4cd3b6c00866fb14e9",
-        "source": "Associated Press",
-        "publishedAt": "2026-12-19T05:01:00Z",
-        "image": "https://dims.apnews.com/dims4/default/10216ce/2147483647/strip/true/crop/4810x3206+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fee%2F14%2Fe6343f7a912337655a17e9c184ae%2F5ba8dab8a464405c83fe68bde8a51708"
+        "title": "Four people taken to hospital after hit-and-run crash on Wake Forest Road - WRAL",
+        "description": "A car with a driver and three passengers were waiting at a red light at Wake Forest Road and New Hope Church Road when they were hit by a pickup truck from behind. All three were taken to the hospital, and the driver of the pickup ran from the scene.",
+        "url": "https://www.wral.com/news/local/four-people-hospitalized-hit-and-run-wake-forest-road-raleigh-december-2026/",
+        "source": "WRAL.com",
+        "publishedAt": "2026-12-20T11:45:32Z",
+        "image": "https://images.wral.com/642191af-0f20-4db0-bdde-87adb7c28390?fpx=40&fpy=38&w=1200&h=630&height=630"
       }
     ],
     "sports": [
       {
-        "title": "Eric Bieniemy: Travis Kelce’s sideline conduct was wrong, he needs to behave like a captain - NBC Sports",
-        "description": "The Chiefs' offensive coordinator says the star tight end was out of line with his actions on the sideline on Sunday.",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-bieniemy-travis-kelces-sideline-conduct-was-wrong-he-needs-to-behave-like-a-captain",
+        "title": "The Protect College Sports Act makes it through Congress - NBC Sports",
+        "description": "The fat cats in college sports have finally got their long-coveted meal — an antitrust exemption that allows them to restrict player pay and mobility.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-act-makes-it-through-congress",
         "source": "NBCSports.com",
-        "publishedAt": "2026-12-19T09:32:23Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9eda70f/2147483647/strip/true/crop/3528x1985+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2e%2Fd9%2F871ba89e43f4af1e91a6e8a7e63e%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2231997152"
+        "publishedAt": "2026-12-20T13:53:51Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/239ff42/2147483647/strip/true/crop/4000x2250+0+208/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F88%2Fb6%2F346d02044f5286da77d6c72efba5%2F2310023448.jpg"
       },
       {
-        "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed - NPR",
-        "description": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
-        "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-        "source": "NPR",
-        "publishedAt": "2026-12-19T07:29:05Z",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4189x2356+0+218/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg"
-      },
-      {
-        "title": "Luka Dončić and Austin Reaves become first teammates in 5 decades to post back-to-back 35-point games - Yahoo Sports",
-        "description": "For the second Lakers win in a row, Luka Dončić posted 42 points while Austin Reaves had 35.",
-        "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-and-austin-reaves-become-first-teammates-in-5-decades-to-post-back-to-back-35-point-games-060125257.html",
+        "title": "College Football Playoff: Texas Tech defends decision that led Thomas Castellanos to throw fateful third-down interception late in loss to Miami - Yahoo Sports",
+        "description": "Thomas Castellanos' third-down throw into triple coverage with less than a minute to go sparked Miami's comeback.",
+        "url": "https://sports.yahoo.com/college-football/article/college-football-playoff-texas-tech-defends-decision-that-led-thomas-castellanos-to-throw-fateful-third-down-interception-late-in-loss-to-miami-131706014.html",
         "source": "Yahoo Entertainment",
-        "publishedAt": "2026-12-19T06:01:00Z",
-        "image": "https://s.yimg.com/lo/mysterio/api/4704f49bc0f81ac492d80f001090511b3c8ce4c25dbc2c376044c56736456d18/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-10%2F8ae4e1a0-f6c1-4139-8d0e-6cbbf9960651"
+        "publishedAt": "2026-12-20T13:17:06Z",
+        "image": "https://s.yimg.com/lo/mysterio/api/baa4193527b954eb0a12ab1c0ef8baf7466d67a99f0cd0ecb68937d74dd73b57/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa41dafd8-c35f-4acc-94a4-f2eaf58957d2"
       },
       {
-        "title": "Misfits Boxing results: Chase DeMoor steals one from Andrei Arlovski to retain heavyweight title - Yahoo Sports",
-        "description": "Former UFC heavyweight champion Arlovski badly hurt DeMoor and appeared to beat him across eight rounds, however the 30-year-old reality star ultimately came...",
-        "url": "https://sports.yahoo.com/boxing/live/misfits-boxing-live-results-demoor-vs-arlovski-round-by-round-updates-ring-walks-for-tonights-fights-223000624.html",
-        "source": "Yahoo Entertainment",
-        "publishedAt": "2026-12-19T05:36:00Z",
-        "image": "https://s.yimg.com/lo/mysterio/api/e2f37231925cc269b96c90f9bf7ab7d8e112512d9399380d2fea59759c85cb61/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdarren-till-vs-luke-rockhold-misfits-22-ring-of-thrones-cropped-cropped_6791.jpg"
+        "title": "Wake Forest set to hire Fresno State head coach Matt Entz - 247Sports",
+        "description": null,
+        "url": "https://247sports.com/college/wake-forest/article/wake-forest-set-to-hire-fresno-state-head-coach-matt-entz-294565745/",
+        "source": "247Sports",
+        "publishedAt": "2026-12-20T13:10:52Z",
+        "image": null
       },
       {
-        "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games - CBS Sports",
-        "description": "A closer look at every game from the College Football Playoff's first round",
-        "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/",
-        "source": "CBS Sports",
-        "publishedAt": "2026-12-19T05:09:00Z",
-        "image": "https://sportshub.cbsistatic.com/i/r/2026/12/17/c709a338-54c5-48a3-b3f9-f85486060cab/thumbnail/1200x675/1718f98bebd3b50c98b0deb9add49303/mensah-picks-1.jpg"
+        "title": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future - ESPN",
+        "description": "The Buccaneers are focused on supporting Bucky Irving and making sure the RB receives the care he needs, according to sources.",
+        "url": "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving",
+        "source": "ESPN",
+        "publishedAt": "2026-12-20T13:00:00Z",
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761639_1296x729_16%2D9.jpg"
+      },
+      {
+        "title": "Heisman voters fell for Jeremiah Smith hype. Darian Mensah is exposing their mistake - USA Today",
+        "description": "Heisman voters overlooked Darian Mensah. His brilliant performance in Miami's CFP thriller against Texas Tech showed just how badly they got it wrong.",
+        "url": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/20/darian-mensah-proves-heisman-voters-wrong-in-miami-cfp-win/93318322007/",
+        "source": "USA Today",
+        "publishedAt": "2026-12-20T12:50:00Z",
+        "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/20/USAT/93319101007-getty-images-2310785500.jpg?crop=4015,2259,x0,y209&width=3200&height=1801&format=pjpg&auto=webp"
       }
     ]
   }
