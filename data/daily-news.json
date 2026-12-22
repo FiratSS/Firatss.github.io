@@ -1,130 +1,114 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "categories": {
     "technology": [
       {
-        "title": "Column | 4 surprisingly hopeful things we learned about the brain this year - The Washington Post",
-        "description": "As a former neuroscientist, I was encouraged by discoveries that show how our brains can adapt and recover.",
-        "url": "https://www.washingtonpost.com/wellness/2026/12/20/4-surprisingly-hopeful-things-we-learned-about-brain-this-year/",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-20T10:34:52Z",
-        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/RXIM2EOC6VABZDN5UODQEKICJQ.jpg&w=1440"
+        "title": "New plastic Javelin Land Speeders swoop into the Horus Heresy - Warhammer Community",
+        "description": "Get your first look at the new Legiones Astartes kit for the Age of Darkness.",
+        "url": "https://www.warhammer-community.com/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy",
+        "source": "Warhammer-community.com",
+        "publishedAt": "2026-12-21T13:57:30Z",
+        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_javelinreveal-dec21-2-share-4gytqwn3qf.jpg"
       },
       {
-        "title": "Retro Recap: Phantasy Star, Ridge Racer & DOOM - All The Classic Gaming News From The Past Week - Time Extension",
+        "title": "50+ PS5 Games to Buy in PS Store's Massive January Sale - Push Square",
+        "description": "Prepare those wallets",
+        "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
+        "source": "Push Square",
+        "publishedAt": "2026-12-21T13:00:00Z",
+        "image": "https://images.pushsquare.com/b7a3e1cb7889a/1280x720.jpg"
+      },
+      {
+        "title": "ASUS teases new ROG Zephyrus gaming laptops for CES 2027 - VideoCardz.com",
+        "description": "ASUS will present its next Zephyrus gaming laptops on January 5. The teaser does not confirm which processors or graphics chips the 2027 models will use.",
+        "url": "https://videocardz.com/newz/asus-teases-new-rog-zephyrus-gaming-laptops-for-ces-2027",
+        "source": "Videocardz.com",
+        "publishedAt": "2026-12-21T12:27:50Z",
+        "image": "https://cdn.videocardz.com/1/2026/12/1d12d.webp"
+      },
+      {
+        "title": "Donkey Kong '94's Long-Awaited Game Boy Color Fan Remaster Arrives This Christmas - Time Extension",
         "description": null,
-        "url": "https://www.timeextension.com/features/retro-recap-phantasy-star-ridge-racer-and-doom-all-the-classic-gaming-news-from-the-past-week",
-        "source": "Timeextension.com",
-        "publishedAt": "2026-12-20T10:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWozMzM1X3RyWHFDb0Y4eHp0LVdUek5aMHVsdDZqX2h4Q2NFaW9DOGY1SklYQkw4bFpPc2dGR01qNFlQLU15SzdSTTFiQ2l0dHhhWkFkaDYzSy03ckx5dExmYkM5WmpXZEdOdC1IZENmR1QxOEEwbFN5YUJzd0FRVTRUd1dnN2U2aG1Gaml2eEpXQkMyYUphT2hiZ2ZDaWI3TC02d3VmQThoZE5XZWQ3aC1FeFEyTmpTQTl0UGtjSQ?oc=5",
+        "source": "Google News",
+        "publishedAt": "2026-12-21T12:00:00Z",
         "image": null
       },
       {
-        "title": "Xbox gets seven new games next week, including Warhounds - TrueAchievements",
-        "description": "Next week, Warhounds, Cast n Chill, Gold Mining Simulator - Definitive Edition, and four more new games launch across Xbox consoles and Xbox PC.",
-        "url": "https://www.trueachievements.com/news/new-xbox-games-december-21",
-        "source": "TrueAchievements",
-        "publishedAt": "2026-12-20T09:04:23Z",
-        "image": "https://www.trueachievements.com/imgs/182091/xbox-gets-seven-new-games-next-week-including-warhounds.jpg"
-      },
-      {
-        "title": "Final Fantasy Embarks on Journey With Kentucky Fried Chicken - Anime News Network",
-        "description": "Not made with real Chocobo // Kentucky Fried Chicken Japan (KFC) and massively popular video game series Final Fantasy announced a collaboration on Friday....",
-        "url": "https://www.animenewsnetwork.com/interest/2026-12-19/final-fantasy-embarks-on-journey-with-kentucky-fried-chicken/.245019",
-        "source": "Anime News Network",
-        "publishedAt": "2026-12-20T04:30:00Z",
-        "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/interest.3/245019/ff-kfc-2026.jpg"
-      },
-      {
-        "title": "We Asked Pro Painters How to Get Neater Edges With a Roller—Here’s How They Use Painter’s Tape - The Spruce",
-        "description": "Professional painters share how painter’s tape on a roller, proper taping, and angled brushwork can help create cleaner paint edges.",
-        "url": "https://www.thespruce.com/how-to-use-painters-tape-on-a-roller-12363640",
-        "source": "Thespruce.com",
-        "publishedAt": "2026-12-20T03:43:00Z",
-        "image": "https://www.thespruce.com/thmb/LFgbonaYvr-PqjpX2umhJPacTeQ=/2124x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1352062298-f2d8265d18184330ab2f0a8da046012e.jpg"
+        "title": "GTA 6 PC Port Vodka 0.9.0 Improves Frame Pacing & Reduces Stutters - DSOGaming",
+        "description": null,
+        "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
+        "source": "DSOGaming",
+        "publishedAt": "2026-12-21T11:48:10Z",
+        "image": null
       }
     ],
     "business": [
       {
-        "title": "Amazon’s Super Sunday sale: 18 of the best deals from Apple, Yeti, Ugg, Ninja, Columbia and more up to 50% off - Yahoo",
-        "description": "Spotted: An adorable Lego build, snuggly Ugg throw and more gift-worthy markdowns that should arrive in time.",
-        "url": "https://shopping.yahoo.com/deals/article/amazons-super-sunday-sale-18-of-the-best-deals-from-apple-yeti-ugg-ninja-columbia-and-more-up-to-50-off-130905727.html",
-        "source": "Yahoo Entertainment",
-        "publishedAt": "2026-12-20T13:04:10Z",
-        "image": "https://s.yimg.com/lo/mysterio/api/b535a46e8ac65882cbac86b7b442de420a4a34b45de61fd75e18982c142b40a8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Feffccca5-35f5-44bd-bf65-d00dc37fbe6a"
-      },
-      {
-        "title": "Roads closed, subways backed up after Brooklyn sinkhole leaves building 'off center' - Gothamist",
-        "description": "Dozens were evacuated and subway service saw severe delays and suspensions",
-        "url": "https://gothamist.com/news/brooklyn-sinkhole-slows-subway-lines-and-forces-water-shutoffs",
-        "source": "Gothamist",
-        "publishedAt": "2026-12-20T13:00:00Z",
-        "image": "https://api-prod.gothamist.com/images/362989/fill-1200x650|format-webp|webpquality-85/"
-      },
-      {
-        "title": "Trump’s son and daughter-in-law pitched this gold dealer. The SEC says it misled retirees. - The Washington Post",
-        "description": "In an agreement former SEC attorneys called unusual, Goldco and its executives would pay $6.1 million in penalties, with none of the money going to investors.",
-        "url": "https://www.washingtonpost.com/politics/2026/12/20/trump-promoted-gold-dealer-goldco-reaches-61-million-sec-deal/",
+        "title": "7 of the best small grocery chains in America - The Washington Post",
+        "description": "We reached out to experts for their thoughts on some of the can’t-miss grocery stores around the country.",
+        "url": "https://www.washingtonpost.com/food/2026/12/21/7-best-small-grocery-chains-america/",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-20T12:33:04Z",
-        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/VRS6UWTQADCMZS6UWGOIJ6CDEA.jpg&w=1440"
+        "publishedAt": "2026-12-21T14:29:59Z",
+        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/FEKFG7Z4M3M6KLQZWVKTBS5Q7Q_size-normalized.JPG&w=1440"
       },
       {
-        "title": "CEO SUNDAY: How Warby Parker’s Neil Blumenthal is leading the company into the smart-glasses era - Fox Business",
-        "description": "From donating 25 million pairs to launching AI smart glasses, Neil Blumenthal shares why Warby Parker’s next chapter still comes down to the details.",
-        "url": "https://www.foxbusiness.com/retail/ceo-sunday-how-warby-parkers-neil-blumenthal-leading-company-smart-glasses-era",
-        "source": "Fox Business",
-        "publishedAt": "2026-12-20T12:00:00Z",
-        "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/neil-blumenthal-ceo-warby-parker-2.jpg?ve=1&tl=1"
+        "title": "SpaceX Scrubs Starship’s Latest Launch - Barron's",
+        "description": "Starship’s 16th test flight could be attempted again depending on whether it can fix the problem.",
+        "url": "https://www.barrons.com/articles/follow-starship-launch-spacex-musk-b326743a",
+        "source": "Barron's",
+        "publishedAt": "2026-12-21T13:46:00Z",
+        "image": "https://images.barrons.com/im-75515893/social"
       },
       {
-        "title": "Four people taken to hospital after hit-and-run crash on Wake Forest Road - WRAL",
-        "description": "A car with a driver and three passengers were waiting at a red light at Wake Forest Road and New Hope Church Road when they were hit by a pickup truck from behind. All three were taken to the hospital, and the driver of the pickup ran from the scene.",
-        "url": "https://www.wral.com/news/local/four-people-hospitalized-hit-and-run-wake-forest-road-raleigh-december-2026/",
-        "source": "WRAL.com",
-        "publishedAt": "2026-12-20T11:45:32Z",
-        "image": "https://images.wral.com/642191af-0f20-4db0-bdde-87adb7c28390?fpx=40&fpy=38&w=1200&h=630&height=630"
+        "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios",
+        "description": "A handful of AI executives are increasingly deciding who gets access to the highest levels of frontier intelligence and at what price.",
+        "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+        "source": "Axios",
+        "publishedAt": "2026-12-21T13:45:31Z",
+        "image": "https://images.axios.com/eLXBYoxTgPPe22VoPe2X5jcXm_4=/0x0:1280x720/1366x768/2026/12/21/1797822288643.jpg"
+      },
+      {
+        "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com - WSJ",
+        "description": null,
+        "url": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6",
+        "source": "The Wall Street Journal",
+        "publishedAt": "2026-12-21T13:30:00Z",
+        "image": null
       }
     ],
     "sports": [
       {
-        "title": "The Protect College Sports Act makes it through Congress - NBC Sports",
-        "description": "The fat cats in college sports have finally got their long-coveted meal — an antitrust exemption that allows them to restrict player pay and mobility.",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-protect-college-sports-act-makes-it-through-congress",
+        "title": "Lions grades vs Vikings: So many A's to go around in Minnesota - Detroit Free Press",
+        "description": "Free Press sports writer Dave Birkett grades the Detroit Lions’ performance in their 27-24 win over the Minnesota Vikings on Sunday in Minneapolis.",
+        "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/21/detroit-lions-grades-vs-vikings-jared-goff-executes-masterful-plan/93319406007/",
+        "source": "Detroit Free Press",
+        "publishedAt": "2026-12-21T13:47:00Z",
+        "image": "https://www.freep.com/gcdn/authoring/authoring-images/2026/12/21/PDTF/93328716007-122126-lionsvikings-2-h-083.jpg?crop=3049,1716,x0,y158&width=3049&height=1716&format=pjpg&auto=webp"
+      },
+      {
+        "title": "Dan Quinn explains late timeout that set up Falcons’ game-winning touchdown - NBC Sports",
+        "description": "Quinn said he wanted to make sure he had the right personnel on the field: \"You're certainly not thinking the next play is going to be a 25-yard touchdown pass.\"",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-explains-late-timeout-that-set-up-falcons-game-winning-touchdown",
         "source": "NBCSports.com",
-        "publishedAt": "2026-12-20T13:53:51Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/239ff42/2147483647/strip/true/crop/4000x2250+0+208/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F88%2Fb6%2F346d02044f5286da77d6c72efba5%2F2310023448.jpg"
+        "publishedAt": "2026-12-21T11:11:26Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/029b56c/2147483647/strip/true/crop/6208x3492+0+324/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F70%2Fff809df04b2e95c91e1251d62cc9%2F2310912186.jpg"
       },
       {
-        "title": "College Football Playoff: Texas Tech defends decision that led Thomas Castellanos to throw fateful third-down interception late in loss to Miami - Yahoo Sports",
-        "description": "Thomas Castellanos' third-down throw into triple coverage with less than a minute to go sparked Miami's comeback.",
-        "url": "https://sports.yahoo.com/college-football/article/college-football-playoff-texas-tech-defends-decision-that-led-thomas-castellanos-to-throw-fateful-third-down-interception-late-in-loss-to-miami-131706014.html",
-        "source": "Yahoo Entertainment",
-        "publishedAt": "2026-12-20T13:17:06Z",
-        "image": "https://s.yimg.com/lo/mysterio/api/baa4193527b954eb0a12ab1c0ef8baf7466d67a99f0cd0ecb68937d74dd73b57/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa41dafd8-c35f-4acc-94a4-f2eaf58957d2"
+        "title": "Week 15 NFL Takeaways: ‘Battle-Tested’ Lions Believe They’re Ready for Playoffs - Sports Illustrated",
+        "description": "Albert Breer talks to Jared Goff about surviving so many injuries. Plus, the Panthers look dangerous, Bo Nix does it again and more.",
+        "url": "https://www.si.com/nfl/week-15-nfl-takeaways-battle-tested-lions-ready-playoffs",
+        "source": "Sports Illustrated",
+        "publishedAt": "2026-12-21T06:57:42Z",
+        "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_66,w_2982,h_1677/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01mabp3327szz76m2b97.jpg"
       },
       {
-        "title": "Wake Forest set to hire Fresno State head coach Matt Entz - 247Sports",
-        "description": null,
-        "url": "https://247sports.com/college/wake-forest/article/wake-forest-set-to-hire-fresno-state-head-coach-matt-entz-294565745/",
-        "source": "247Sports",
-        "publishedAt": "2026-12-20T13:10:52Z",
-        "image": null
-      },
-      {
-        "title": "Sources: Buccaneers focused on supporting Bucky Irving, not RB's football future - ESPN",
-        "description": "The Buccaneers are focused on supporting Bucky Irving and making sure the RB receives the care he needs, according to sources.",
-        "url": "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving",
-        "source": "ESPN",
-        "publishedAt": "2026-12-20T13:00:00Z",
-        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761639_1296x729_16%2D9.jpg"
-      },
-      {
-        "title": "Heisman voters fell for Jeremiah Smith hype. Darian Mensah is exposing their mistake - USA Today",
-        "description": "Heisman voters overlooked Darian Mensah. His brilliant performance in Miami's CFP thriller against Texas Tech showed just how badly they got it wrong.",
-        "url": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/20/darian-mensah-proves-heisman-voters-wrong-in-miami-cfp-win/93318322007/",
-        "source": "USA Today",
-        "publishedAt": "2026-12-20T12:50:00Z",
-        "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/20/USAT/93319101007-getty-images-2310785500.jpg?crop=4015,2259,x0,y209&width=3200&height=1801&format=pjpg&auto=webp"
+        "title": "With Cowboys eliminated, Brian Schottenheimer’s future becomes the focal point - NBC Sports",
+        "description": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-cowboys-eliminated-brian-schottenheimers-future-becomes-the-focal-point",
+        "source": "NBCSports.com",
+        "publishedAt": "2026-12-21T04:57:51Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/483cee8/2147483647/strip/true/crop/8192x4608+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2Fe0%2F9d43e65143579167b6c5973317b2%2F2310259955.jpg"
       }
     ]
   }
