@@ -1,114 +1,122 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "categories": {
     "technology": [
       {
-        "title": "New plastic Javelin Land Speeders swoop into the Horus Heresy - Warhammer Community",
-        "description": "Get your first look at the new Legiones Astartes kit for the Age of Darkness.",
-        "url": "https://www.warhammer-community.com/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy",
-        "source": "Warhammer-community.com",
-        "publishedAt": "2026-12-21T13:57:30Z",
-        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_javelinreveal-dec21-2-share-4gytqwn3qf.jpg"
-      },
-      {
-        "title": "50+ PS5 Games to Buy in PS Store's Massive January Sale - Push Square",
-        "description": "Prepare those wallets",
-        "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
-        "source": "Push Square",
-        "publishedAt": "2026-12-21T13:00:00Z",
-        "image": "https://images.pushsquare.com/b7a3e1cb7889a/1280x720.jpg"
-      },
-      {
-        "title": "ASUS teases new ROG Zephyrus gaming laptops for CES 2027 - VideoCardz.com",
-        "description": "ASUS will present its next Zephyrus gaming laptops on January 5. The teaser does not confirm which processors or graphics chips the 2027 models will use.",
-        "url": "https://videocardz.com/newz/asus-teases-new-rog-zephyrus-gaming-laptops-for-ces-2027",
-        "source": "Videocardz.com",
-        "publishedAt": "2026-12-21T12:27:50Z",
-        "image": "https://cdn.videocardz.com/1/2026/12/1d12d.webp"
-      },
-      {
-        "title": "Donkey Kong '94's Long-Awaited Game Boy Color Fan Remaster Arrives This Christmas - Time Extension",
+        "title": "Major Xbox Network outage leaves players unable to sign in or play games online - TrueAchievements",
         "description": null,
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWozMzM1X3RyWHFDb0Y4eHp0LVdUek5aMHVsdDZqX2h4Q2NFaW9DOGY1SklYQkw4bFpPc2dGR01qNFlQLU15SzdSTTFiQ2l0dHhhWkFkaDYzSy03ckx5dExmYkM5WmpXZEdOdC1IZENmR1QxOEEwbFN5YUJzd0FRVTRUd1dnN2U2aG1Gaml2eEpXQkMyYUphT2hiZ2ZDaWI3TC02d3VmQThoZE5XZWQ3aC1FeFEyTmpTQTl0UGtjSQ?oc=5",
-        "source": "Google News",
-        "publishedAt": "2026-12-21T12:00:00Z",
+        "url": "https://www.trueachievements.com/news/xbox-network-outage-down-december-2026",
+        "source": "TrueAchievements",
+        "publishedAt": "2026-12-22T11:24:27Z",
         "image": null
       },
       {
-        "title": "GTA 6 PC Port Vodka 0.9.0 Improves Frame Pacing & Reduces Stutters - DSOGaming",
+        "title": "Can Microsoft Finally ‘De-Enshittify’ Windows 11? - Gizmodo",
         "description": null,
-        "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
-        "source": "DSOGaming",
-        "publishedAt": "2026-12-21T11:48:10Z",
+        "url": "https://gizmodo.com/microsoft-windows-11-fixes-2000854273",
+        "source": "Gizmodo.com",
+        "publishedAt": "2026-12-22T11:00:00Z",
         "image": null
+      },
+      {
+        "title": "LPDIMM Memory Integrates LPDDR5 DRAM on Pluggable SODIMM Sticks, Brings 20% Lower Cost & 60% Power Reduction While Offering Similar or Better Performance - Wccftech",
+        "description": "Longsys developed a new memory form factor which it's calling LPDIMM, as it combines LPDDR5 DRAM with SODIMM sticks for cost effectiveness.",
+        "url": "https://wccftech.com/lpdimm-memory-lpddr5-dram-pluggable-sodimm-sticks-lower-cost-better-performance/",
+        "source": "Wccftech",
+        "publishedAt": "2026-12-22T07:25:44Z",
+        "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/LPDIMM-Memory.jpg"
+      },
+      {
+        "title": "Metacritic Reveals \"The Worst Video Games Of 2026\" - Nintendo Life",
+        "description": "Did you play any of these games?",
+        "url": "https://www.nintendolife.com/news/2026/12/metacritic-reveals-the-worst-video-games-of-2026",
+        "source": "Nintendo Life",
+        "publishedAt": "2026-12-22T06:30:00Z",
+        "image": "https://images.nintendolife.com/f4a8efe8681d7/1280x720.jpg"
+      },
+      {
+        "title": "Galaxy S27's Exynos 2700 chip goes official with up to 33% more powerful GPU - SamMobile",
+        "description": "Samsung unveils the 2nm Exynos 2700 with up to 19% faster CPU, 50% better AI efficiency, 8K APV video, and improved thermals.",
+        "url": "https://www.sammobile.com/news/galaxy-s27-exynos-2700-chip-official-33-percent-more-powerful-gpu/",
+        "source": "SamMobile",
+        "publishedAt": "2026-12-22T03:44:00Z",
+        "image": "https://www.sammobile.com/wp-content/uploads/2026/12/Samsung-Exynos-2700-Processor.jpg"
       }
     ],
     "business": [
       {
-        "title": "7 of the best small grocery chains in America - The Washington Post",
-        "description": "We reached out to experts for their thoughts on some of the can’t-miss grocery stores around the country.",
-        "url": "https://www.washingtonpost.com/food/2026/12/21/7-best-small-grocery-chains-america/",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-21T14:29:59Z",
-        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/FEKFG7Z4M3M6KLQZWVKTBS5Q7Q_size-normalized.JPG&w=1440"
+        "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees - Yahoo Finance",
+        "description": "Nvidia CEO Jensen Huang sent a letter to employees ahead of the holidays, acknowledging his mistakes and saying he's 'all in' on the company.",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html",
+        "source": "Yahoo Entertainment",
+        "publishedAt": "2026-12-22T10:58:57Z",
+        "image": "https://s.yimg.com/lo/mysterio/api/cf57385a296a50f834c9babe14a128a3c4dafda02c1f1cbc0509ee3580acec49/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe27c959d-cc63-408a-9162-599475b98e14"
       },
       {
-        "title": "SpaceX Scrubs Starship’s Latest Launch - Barron's",
-        "description": "Starship’s 16th test flight could be attempted again depending on whether it can fix the problem.",
-        "url": "https://www.barrons.com/articles/follow-starship-launch-spacex-musk-b326743a",
-        "source": "Barron's",
-        "publishedAt": "2026-12-21T13:46:00Z",
-        "image": "https://images.barrons.com/im-75515893/social"
+        "title": "As billionaire-bashing rises, ultra-wealthy turn to Trump Accounts - Politico",
+        "description": "The administration's tax-advantaged investment plans for kids has given some of the wealthiest individuals a way to push back on Democrats' — and the public's — criticisms.",
+        "url": "https://www.politico.com/news/2026/12/21/as-billionaire-bashing-rises-ultra-wealthy-turn-to-trump-accounts-01211523",
+        "source": "Politico",
+        "publishedAt": "2026-12-22T10:12:37Z",
+        "image": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F8a%2F61%2F7e03eb694dcfa4e78689a345724d%2Ftrump-978-4.jpg"
       },
       {
-        "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios",
-        "description": "A handful of AI executives are increasingly deciding who gets access to the highest levels of frontier intelligence and at what price.",
-        "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-        "source": "Axios",
-        "publishedAt": "2026-12-21T13:45:31Z",
-        "image": "https://images.axios.com/eLXBYoxTgPPe22VoPe2X5jcXm_4=/0x0:1280x720/1366x768/2026/12/21/1797822288643.jpg"
+        "title": "AI agents organize “wedding,” write poetry in the latest instance of misbehavior - NPR",
+        "description": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
+        "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+        "source": "NPR",
+        "publishedAt": "2026-12-22T09:18:24Z",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7400x4163+0+385/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3b%2F1d%2F6d301d1b451793121abac9033028%2Fgettyimages-2295204041.jpg"
       },
       {
-        "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com - WSJ",
-        "description": null,
-        "url": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6",
-        "source": "The Wall Street Journal",
-        "publishedAt": "2026-12-21T13:30:00Z",
-        "image": null
+        "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress - AP News",
+        "description": "China has warned of possible countermeasures to protect its companies and interests after the U.S. Congress passed a bill restricting the export of advanced computer chips to China. The Ministry of Commerce on Tuesday criticized the U.S. for overstretching na…",
+        "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e",
+        "source": "Associated Press",
+        "publishedAt": "2026-12-22T09:17:00Z",
+        "image": "https://dims.apnews.com/dims4/default/4966d64/2147483647/strip/true/crop/8058x5372+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F50%2F0c%2F1c19b3223ac78fd92e2c14678d5d%2F111bd496bc7042b88b4ef97652205269"
       }
     ],
     "sports": [
       {
-        "title": "Lions grades vs Vikings: So many A's to go around in Minnesota - Detroit Free Press",
-        "description": "Free Press sports writer Dave Birkett grades the Detroit Lions’ performance in their 27-24 win over the Minnesota Vikings on Sunday in Minneapolis.",
-        "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/21/detroit-lions-grades-vs-vikings-jared-goff-executes-masterful-plan/93319406007/",
-        "source": "Detroit Free Press",
-        "publishedAt": "2026-12-21T13:47:00Z",
-        "image": "https://www.freep.com/gcdn/authoring/authoring-images/2026/12/21/PDTF/93328716007-122126-lionsvikings-2-h-083.jpg?crop=3049,1716,x0,y158&width=3049&height=1716&format=pjpg&auto=webp"
-      },
-      {
-        "title": "Dan Quinn explains late timeout that set up Falcons’ game-winning touchdown - NBC Sports",
-        "description": "Quinn said he wanted to make sure he had the right personnel on the field: \"You're certainly not thinking the next play is going to be a 25-yard touchdown pass.\"",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-explains-late-timeout-that-set-up-falcons-game-winning-touchdown",
+        "title": "Big hit on Patrick Mahomes gave Chiefs a last-ditch field-goal attampt - NBC Sports",
+        "description": "After the Patriots took a late lead over the Chiefs on Monday night, Kansas City had a chance (but not much of one) to get the ball in range for a field goal that would have forced overtime.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/big-hit-on-patrick-mahomes-gave-chiefs-a-last-ditch-field-goal-attampt",
         "source": "NBCSports.com",
-        "publishedAt": "2026-12-21T11:11:26Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/029b56c/2147483647/strip/true/crop/6208x3492+0+324/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F70%2Fff809df04b2e95c91e1251d62cc9%2F2310912186.jpg"
+        "publishedAt": "2026-12-22T11:41:09Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8ba566a/2147483647/strip/true/crop/4674x2629+0+240/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F9e%2F1158da9348f1bd1097bb80c4ee05%2F2026-12-22t032123z-1328184035-mt1usatoday30646466-rtrmadp-3-nfl-new-england-patriots-at-kansas-city-chiefs.jpg"
       },
       {
-        "title": "Week 15 NFL Takeaways: ‘Battle-Tested’ Lions Believe They’re Ready for Playoffs - Sports Illustrated",
-        "description": "Albert Breer talks to Jared Goff about surviving so many injuries. Plus, the Panthers look dangerous, Bo Nix does it again and more.",
-        "url": "https://www.si.com/nfl/week-15-nfl-takeaways-battle-tested-lions-ready-playoffs",
-        "source": "Sports Illustrated",
-        "publishedAt": "2026-12-21T06:57:42Z",
-        "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_66,w_2982,h_1677/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01mabp3327szz76m2b97.jpg"
+        "title": "Tim Benz: Will Howard saved Mike McCarthy before taking a snap. Now, who’s gonna save Howard? - TribLIVE.com",
+        "description": null,
+        "url": "https://triblive.com/sports/tim-benz-will-howard-saved-mike-mccarthy-before-taking-a-snap-now-whos-gonna-save-howard/",
+        "source": "TribLIVE",
+        "publishedAt": "2026-12-22T11:10:38Z",
+        "image": null
       },
       {
-        "title": "With Cowboys eliminated, Brian Schottenheimer’s future becomes the focal point - NBC Sports",
-        "description": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-cowboys-eliminated-brian-schottenheimers-future-becomes-the-focal-point",
-        "source": "NBCSports.com",
-        "publishedAt": "2026-12-21T04:57:51Z",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/483cee8/2147483647/strip/true/crop/8192x4608+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2Fe0%2F9d43e65143579167b6c5973317b2%2F2310259955.jpg"
+        "title": "Boston College suspends men’s hockey team after hazing probe - WCVB",
+        "description": "Boston College suspended its men’s hockey team for two weeks after a hazing investigation and ordered anti-hazing training for all players.",
+        "url": "https://www.wcvb.com/article/bc-hockey-team-suspended-after-hazing-investigation/74762917",
+        "source": "WCVB Boston",
+        "publishedAt": "2026-12-22T10:16:00Z",
+        "image": "https://kubrick.htvapps.com/htv-prod/images/509cda8e-fb3e-41a0-9535-2af67a123807.jpg?crop=1xw%3A0.844574780058651xh%3Bcenter%2Ctop&resize=1200%3A*"
+      },
+      {
+        "title": "Lakers vs. Pacers Player Grades: Luka Dončić, Walker Kessler lead the way - Silver Screen and Roll",
+        "description": "Grading every Lakers player’s performance from the team’s 109-108 win over the Pacers.",
+        "url": "https://www.silverscreenandroll.com/lakers-analysis/130532/lakers-pacers-stats-box-score-recap-austin-reaves-luka-doncic",
+        "source": "Silver Screen and Roll ",
+        "publishedAt": "2026-12-22T09:11:35Z",
+        "image": "https://platform.silverscreenandroll.com/wp-content/uploads/sites/144/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY306466781042356536.jpg?quality=90&strip=all&crop=0%2C10.726960820927%2C100%2C78.546078358146&w=1200"
+      },
+      {
+        "title": "Baltimore Ravens vs. Pittsburgh Steelers Live Score and Stats - December 20, 2026 Gametracker - CBS Sports",
+        "description": "Live NFL scores at CBSSports.com. Check out the NFL scoreboard, box scores, expert picks and game recaps.",
+        "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261220_BAL@PIT/",
+        "source": "CBS Sports",
+        "publishedAt": "2026-12-22T06:34:23Z",
+        "image": "https://sportsfly.cbsistatic.com/fly-941/bundles/sportsmediacss/images/fantasy/default-article-image-large.png"
       }
     ]
   }
