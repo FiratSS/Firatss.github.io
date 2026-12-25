@@ -1,90 +1,114 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "categories": {
     "technology": [
       {
-        "title": "Are We Starting to Talk Like Chatbots? - The New York Times",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWEdzSl9nOHhFQW9vTDVEdnY0STJJQ3JrRnE1MFBoc0tsRUJOeDA0NWIxZWhwN1dNdTRJUmMzd2oySzVaT1ItN1JiOXkzbUtIdS1tWGhxSGE2cHhzbzdfYjJtZFNodUZQeFJ0UWNyTUdlYkJGQnc1b18xUGRILUxfVWI4dw?oc=5",
-        "source": "Google News",
-        "publishedAt": "2026-12-23T10:02:16Z",
-        "image": null
+        "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub - TechPowerUp",
+        "description": "Rockstar's parent company, Take-Two Interactive, has been hard at work taking down unofficial GTA 6 PC ports. In its latest DMCA notice, published on December 22, Take-Two names the popular GTA 6 port \"Vodka\" and eight other repositories along with their fork…",
+        "url": "https://www.techpowerup.com/356092/take-twos-latest-dmca-notice-knocks-gta-6-pc-port-vodka-off-github",
+        "source": "Techpowerup.com",
+        "publishedAt": "2026-12-23T23:38:35Z",
+        "image": "https://www.techpowerup.com/img/tnJSF9ALSWfOnqBr.jpg"
       },
       {
-        "title": "Season’s Greetings! With an Assist From A.I. - The New York Times",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUkJSVkpjdE1IdGNvMlNackNuQ09xUjJrandKdkt3RWpNb0RBanQ4T3o1VUJVNFV6SFJINzdrWWlCaDd6MUpmR1dhSnI2ZUI4R3NXS0gzSnA1RGxzQ2hGelpPYXVwczRnZzdfdTZTQjdSZFFDWnVKcm03V3cxVWtHMDZvblh3cDZvTzZv?oc=5",
-        "source": "Google News",
-        "publishedAt": "2026-12-23T10:01:55Z",
-        "image": null
+        "title": "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode - Kotaku",
+        "description": "Merry asbestos-induced Christmas to everybody (except ranked players)",
+        "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
+        "source": "Kotaku",
+        "publishedAt": "2026-12-23T23:30:52Z",
+        "image": "https://kotaku.com/app/uploads/2026/12/the-broker.jpg"
       },
       {
-        "title": "iOS 27.3.1: Apple Pushes Unprecedented Pre-Holiday iPhone Update With 3 Key Fixes - Forbes",
-        "description": null,
-        "url": "https://www.forbes.com/sites/davidphelan/2026/12/23/ios-2731-apple-pushes-unprecedented-pre-holiday-iphone-update-with-3-key-fixes/",
-        "source": "Forbes",
-        "publishedAt": "2026-12-23T09:38:00Z",
-        "image": null
+        "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing? - IGN",
+        "description": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+        "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+        "source": "IGN",
+        "publishedAt": "2026-12-23T23:15:36Z",
+        "image": "https://assets-prd.ignimgs.com/2026/10/28/codmw4thumb-1793203710340.png?width=1280&format=jpg&auto=webp&quality=80"
       },
       {
-        "title": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027 - Nintendo Life",
-        "description": "\"The sleeping blades have woken!\"",
-        "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
-        "source": "Nintendo Life",
-        "publishedAt": "2026-12-23T05:30:00Z",
-        "image": "https://images.nintendolife.com/56b6a0d028c10/1280x720.jpg"
+        "title": "Love And Deepspace Studio Bans The Word ‘Valko,’ Fuels Dumpster Fire - Kotaku",
+        "description": "Ahead of the game's third anniversary, Infold Games shared new announcements before tossing a grenade at the fan communities",
+        "url": "https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020",
+        "source": "Kotaku",
+        "publishedAt": "2026-12-23T21:46:17Z",
+        "image": "https://kotaku.com/app/uploads/2026/12/lads-chibis-1200x675.jpg"
       },
       {
-        "title": "Resident Evil Requiem Producer Shares New Details About Echoes of Spencer - GamerBraves",
-        "description": null,
-        "url": "https://www.gamerbraves.com/resident-evil-requiem-producer-shares-new-details-about-echoes-of-spencer/",
-        "source": "Gamerbraves.com",
-        "publishedAt": "2026-12-23T03:24:14Z",
-        "image": null
+        "title": "LEGO The Incredibles has been delisted, including on Nintendo Switch - Nintendo Everything",
+        "description": "LEGO The Incredibles has been the latest casualty of a delisting. The game has been removed on digital storefronts, including the Nintendo eShop for Switch (and Switch 2). LEGO The Incredibles originally launched in June 2018. The title has been available dig…",
+        "url": "https://nintendoeverything.com/lego-the-incredibles-has-been-delisted-including-on-nintendo-switch/",
+        "source": "Nintendoeverything.com",
+        "publishedAt": "2026-12-23T21:42:15Z",
+        "image": "https://nintendoeverything.com/wp-content/uploads/LEGO-The-Incredibles-delisted.jpg"
       }
     ],
     "business": [
       {
-        "title": "Trump signals hesitation over signing chip export control bill - Yahoo Finance",
-        "description": "President Trump signaled hesitation about signing export control legislation.",
-        "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
-        "source": "Yahoo Entertainment",
-        "publishedAt": "2026-12-23T11:13:45Z",
-        "image": "https://s.yimg.com/lo/mysterio/api/801f6364fa87860e7a3ba799ab669fbaeb072a730c533c9b075ab124b77d0aa9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Faaef8bd0-52c0-46c2-a733-b5f47cd6cf35"
+        "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
+        "description": "Once upon a time, Nvidia's earnings shrank by more than half in a single year. Could it happen again?",
+        "url": "https://www.fool.com/investing/2026/12/24/could-nvidia-stock-really-fall-to-62-a-share/",
+        "source": "Motley Fool",
+        "publishedAt": "2026-12-24T07:17:01Z",
+        "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a4bae1da4a05d0d0e00a764e0d498057cecc411-3240x2160.jpg&w=1200&op=resize"
       },
       {
-        "title": "Jeff Bezos' divorce cost $5.3 million per day of marriage. MacKenzie Scott is giving it away faster - Fortune",
-        "description": "She donated more than $26 billion between the July 2019 divorce and December 2025, which works out to roughly $11 million a day.",
-        "url": "https://fortune.com/2026/12/23/jeff-bezos-divorce-cost-5-3-million-per-day-he-was-married-mackenzie-scott-philanthropy-26-billion/",
-        "source": "Fortune",
-        "publishedAt": "2026-12-23T08:04:00Z",
-        "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297228123-e1797972302613.jpg?resize=1200,600"
+        "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
+        "description": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+        "source": "CNBC",
+        "publishedAt": "2026-12-24T05:40:55Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108576906-1798046336839-NYSE_Traders-OB-Photo-AS-20261222-PRESS-08.jpg?v=1798046422&w=1920&h=1080"
+      },
+      {
+        "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
+        "description": "A power outage left parts of Raleigh-Durham International Airport in the dark for several hours Wednesday night amid the holiday travel rush before lights came back on in Terminal 1 around 10:45 p.m.",
+        "url": "https://www.wral.com/news/local/rdu-airport-power-outage-december-2026/",
+        "source": "WRAL.com",
+        "publishedAt": "2026-12-24T04:02:36Z",
+        "image": "https://assets.wral.com/e1cb0c7e-7b88-4be5-ac2b-eaf4a5272be2?w=1200&h=630&height=630"
       }
     ],
     "sports": [
       {
-        "title": "South Dakota AD apologizes for message blasting football players' transfer plans - ESPN",
-        "description": "South Dakota athletic director Jon Schemmel apologized Tuesday for a social media message criticizing star quarterback Austyn Modrzewski and other top Coyotes football players who announced their plans to transfer.",
-        "url": "https://www.espn.com/college-football/story/_/id/50864642/south-dakota-ad-jon-schemmel-apologizes-message-criticizing-players-transfer-plans",
-        "source": "ESPN",
-        "publishedAt": "2026-12-23T04:17:00Z",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1223%2Fr1763524_1296x729_16%2D9.jpg"
+        "title": "Stephen Curry becomes 15th player in NBA history with 27,000 career points - AP News",
+        "description": "Stephen Curry became the 15th player in NBA history with 27,000 career points, reaching the milestone late in the first half of the Golden State Warriors’ 114-109 loss to the Los Angeles Clippers on Wednesday night. Curry entered the night needing 10 points t…",
+        "url": "https://apnews.com/article/warriors-curry-27000-points-d30e73f638cd466250622b50b343304f",
+        "source": "Associated Press",
+        "publishedAt": "2026-12-24T06:32:00Z",
+        "image": "https://dims.apnews.com/dims4/default/376eb38/2147483647/strip/true/crop/7621x5081+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe7%2Fcf%2Fd9e60fd7e0267debb2ebeb935cd6%2Faaa57870a08a47708431301dca750637"
       },
       {
-        "title": "Sources: Wake Forest to hire Fresno State's Benedetto as defensive coordinator - ESPN",
-        "description": "Wake Forest and new coach Matt Entz are expected to hire Fresno State's Nick Benedetto as the school's new defensive coordinator, sources told ESPN's Pete Thamel Tuesday night, a move that will reunite the two after being on the Bulldogs staff this year.",
-        "url": "https://www.espn.com/college-football/story/_/id/50863368/wake-forest-add-benedetto-defensive-coordinator",
-        "source": "ESPN",
-        "publishedAt": "2026-12-23T01:48:00Z",
-        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1223%2Fr1763478_1296x729_16%2D9.jpg"
+        "title": "Lakers vs. Nuggets Player Grades: The mighty fall sometimes - Silver Screen and Roll",
+        "description": "Grading every Lakers player’s performance from the team’s 132-110 loss to the Nuggets.",
+        "url": "https://www.silverscreenandroll.com/lakers-analysis/130611/lakers-nuggets-stats-box-score-recap-austin-reaves-luka-doncic",
+        "source": "Silver Screen and Roll ",
+        "publishedAt": "2026-12-24T06:28:00Z",
+        "image": "https://platform.silverscreenandroll.com/wp-content/uploads/sites/144/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30658395274162402.jpg?quality=90&strip=all&crop=0%2C10.730339515413%2C100%2C78.539320969174&w=1200"
       },
       {
-        "title": "Live streaming, updates, news: Penguins vs. Sabres, 7:08 p.m. - DK Pittsburgh Sports",
-        "description": null,
-        "url": "https://www.dkpittsburghsports.com/team/penguins/feed?page\\\\u003d0\\\\u0026content\\\\u003dpenguins-sabres-game-schedule-streaming-updates-tlh",
-        "source": "DKPittsburghSports.com",
-        "publishedAt": "2026-12-23T01:24:16Z",
-        "image": null
+        "title": "Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Bijan Robinson as Chuba Hubbard earns elite marks - CBS Sports",
+        "description": "Chuba Hubbard earns an elite confidence score, while Matthew Stafford and Jayden Daniels are difficult to trust in Week 16",
+        "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-16-ppr-cheat-sheet/",
+        "source": "CBS Sports",
+        "publishedAt": "2026-12-24T01:46:17Z",
+        "image": "https://sportshub.cbsistatic.com/i/r/2026/12/13/c85074cc-7682-4c5c-b51c-d62abcf257fe/thumbnail/1200x675/2b16b6994aaf23835bf752dd81cb90c4/imagn-chuba-hubbard-panthers.jpg"
+      },
+      {
+        "title": "Week 16 NFL picks against the spread, predictions for every game: Can Chiefs keep up with the 49ers? - Yahoo Sports",
+        "description": "The Chiefs aren't a bad team, but the 49ers are clearly on another level.",
+        "url": "https://sports.yahoo.com/nfl/betting/article/week-16-nfl-picks-against-the-spread-predictions-for-every-game-can-chiefs-keep-up-with-the-49ers-212644075.html",
+        "source": "Yahoo Entertainment",
+        "publishedAt": "2026-12-24T01:07:00Z",
+        "image": "https://s.yimg.com/lo/mysterio/api/3a6a154b68f34f68d42e404e03ca87cb379d09d0c0db834a0cd84058102f2432/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F27026003-5d25-4ecb-83f3-d2535a460af1"
+      },
+      {
+        "title": "Swoosh, there it is! Durant wears Nikes in 1st game since shoe giant severs ties with Rockets star - AP News",
+        "description": "Kevin Durant isn't ready to end his relationship with Nike despite their recent split. On Wednesday, Durant wore his signature Nike shoes during a game, even after the company ended their deal. He autographed the shoes and gave them to kids, saying, \"I'm KD. …",
+        "url": "https://apnews.com/article/kevin-durant-nike-termination-lebron-james-a9a14ed96f075126c7a2e628bb1af38e",
+        "source": "Associated Press",
+        "publishedAt": "2026-12-24T00:52:00Z",
+        "image": "https://dims.apnews.com/dims4/default/03fd36d/2147483647/strip/true/crop/1634x1089+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F83%2F43%2F3f71b5981484e915b10bcd897f66%2F6b616ce7b9814931a46e23ceb361d07f"
       }
     ]
   }
