@@ -1,114 +1,130 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "categories": {
     "technology": [
       {
-        "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub - TechPowerUp",
-        "description": "Rockstar's parent company, Take-Two Interactive, has been hard at work taking down unofficial GTA 6 PC ports. In its latest DMCA notice, published on December 22, Take-Two names the popular GTA 6 port \"Vodka\" and eight other repositories along with their fork…",
-        "url": "https://www.techpowerup.com/356092/take-twos-latest-dmca-notice-knocks-gta-6-pc-port-vodka-off-github",
-        "source": "Techpowerup.com",
-        "publishedAt": "2026-12-23T23:38:35Z",
-        "image": "https://www.techpowerup.com/img/tnJSF9ALSWfOnqBr.jpg"
+        "title": "Crimson Desert dev explains why they're bringing the game to Switch 2, details challenges - GoNintendo",
+        "description": "Still targeting first-half 2027",
+        "url": "https://www.gonintendo.com/contents/68520-crimson-desert-dev-explains-why-they-re-bringing-the-game-to-switch-2-details",
+        "source": "GoNintendo",
+        "publishedAt": "2026-12-25T06:32:27Z",
+        "image": "https://gonintendo.com/attachments/image/90555/file/medium-ddd91926e99c20413643a839e83f5e44.png"
       },
       {
-        "title": "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode - Kotaku",
-        "description": "Merry asbestos-induced Christmas to everybody (except ranked players)",
-        "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
-        "source": "Kotaku",
-        "publishedAt": "2026-12-23T23:30:52Z",
-        "image": "https://kotaku.com/app/uploads/2026/12/the-broker.jpg"
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian - The Hacker News",
+        "description": "A backdoor in Debian's anacron can run a 4 KB payload as root if its SHA-256 hash matches one hidden in an error message.",
+        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "source": "Internet",
+        "publishedAt": "2026-12-25T05:46:00Z",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg"
       },
       {
-        "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing? - IGN",
-        "description": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
-        "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
-        "source": "IGN",
-        "publishedAt": "2026-12-23T23:15:36Z",
-        "image": "https://assets-prd.ignimgs.com/2026/10/28/codmw4thumb-1793203710340.png?width=1280&format=jpg&auto=webp&quality=80"
+        "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass - 9to5Mac",
+        "description": "New leak images reportedly show quad-curved cover glass for the iPhone 20 Pro, hinting at a bezel-free look for Apple’s 2027 redesign.",
+        "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+        "source": "9to5Mac",
+        "publishedAt": "2026-12-25T01:33:00Z",
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82&strip=all&resize=1200,628"
       },
       {
-        "title": "Love And Deepspace Studio Bans The Word ‘Valko,’ Fuels Dumpster Fire - Kotaku",
-        "description": "Ahead of the game's third anniversary, Infold Games shared new announcements before tossing a grenade at the fan communities",
-        "url": "https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020",
-        "source": "Kotaku",
-        "publishedAt": "2026-12-23T21:46:17Z",
-        "image": "https://kotaku.com/app/uploads/2026/12/lads-chibis-1200x675.jpg"
+        "title": "Google Antigravity resets Gemini quota as holiday surprise - 9to5Google",
+        "description": "As a holiday surprise for users, Google on Christmas Eve reset the Gemini quota in Antigravity. Given that...",
+        "url": "http://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+        "source": "9to5google.com",
+        "publishedAt": "2026-12-25T00:28:00Z",
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-holiday-reset.webp?resize=1200,628"
       },
       {
-        "title": "LEGO The Incredibles has been delisted, including on Nintendo Switch - Nintendo Everything",
-        "description": "LEGO The Incredibles has been the latest casualty of a delisting. The game has been removed on digital storefronts, including the Nintendo eShop for Switch (and Switch 2). LEGO The Incredibles originally launched in June 2018. The title has been available dig…",
-        "url": "https://nintendoeverything.com/lego-the-incredibles-has-been-delisted-including-on-nintendo-switch/",
-        "source": "Nintendoeverything.com",
-        "publishedAt": "2026-12-23T21:42:15Z",
-        "image": "https://nintendoeverything.com/wp-content/uploads/LEGO-The-Incredibles-delisted.jpg"
+        "title": "3 Third-Party Products Compatible With Ryobi 40V Batteries - SlashGear",
+        "description": "Your 40-volt Ryobi battery packs can be used to power third-party devices, such as LED work lights, wireless chargers, and power inverters.",
+        "url": "https://www.slashgear.com/2350455/third-party-products-compatible-with-ryobi-40v-batteries/",
+        "source": "SlashGear",
+        "publishedAt": "2026-12-24T23:15:00Z",
+        "image": "https://www.slashgear.com/img/gallery/3-third-party-products-compatible-with-ryobi-40v-batteries/l-intro-1797542844.jpg"
       }
     ],
     "business": [
       {
-        "title": "Could Nvidia Stock Really Fall to $62 a Share? - The Motley Fool",
-        "description": "Once upon a time, Nvidia's earnings shrank by more than half in a single year. Could it happen again?",
-        "url": "https://www.fool.com/investing/2026/12/24/could-nvidia-stock-really-fall-to-62-a-share/",
-        "source": "Motley Fool",
-        "publishedAt": "2026-12-24T07:17:01Z",
-        "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a4bae1da4a05d0d0e00a764e0d498057cecc411-3240x2160.jpg&w=1200&op=resize"
+        "title": "OpenAI Shares Images From the Wedding Held by Its AI Agents - Gizmodo",
+        "description": "The company's AI agents created a game called 'Heart of the Lake' where they could hold their wedding. 71 pairs of agents exchanged rings.",
+        "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+        "source": "Gizmodo.com",
+        "publishedAt": "2026-12-25T06:46:39Z",
+        "image": "https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1200x675.jpg"
       },
       {
-        "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
-        "description": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
-        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-        "source": "CNBC",
-        "publishedAt": "2026-12-24T05:40:55Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108576906-1798046336839-NYSE_Traders-OB-Photo-AS-20261222-PRESS-08.jpg?v=1798046422&w=1920&h=1080"
+        "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3dqUWdCNk9xd29CQnk0bzZTdUM3Ym9rUExab21GWV84Q1hIb0Jkc0hockk0TUw3YzU4R2RJbmhxbGduWmFXSXpiUW9qbDlMcVdaS3pESXRFUmtjSlJha21jWlBWS2FOZHIwMUVoczA1YmNzRDlVWmkwZlczdDRHQ2laWTYwcGNTX3EtVnRGQ2xBRGNINEhjc29KaTJ3eDZy0gGmAUFVX3lxTE1ROE1TeTd0WjJ5a0twMWFMckFUdjhaZENPanUtOUlPem1obzRCR3RQWFVkdm01OE04S1JpQUV4dkJoSllVc2toT3NWUzVoUGlGdFNKSWZ1UHVBYWY0QXllbFA2cEQ5Z2dnTXMtaTE1b1FRcmZ3THBMT3B0ZnVYMXNfSHpjUXJNZ1labldFeUotakdIQ3VxbzE5OUxSLXpaZEpHWWtWTmc?oc=5",
+        "source": "Google News",
+        "publishedAt": "2026-12-25T05:00:58Z",
+        "image": null
       },
       {
-        "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
-        "description": "A power outage left parts of Raleigh-Durham International Airport in the dark for several hours Wednesday night amid the holiday travel rush before lights came back on in Terminal 1 around 10:45 p.m.",
-        "url": "https://www.wral.com/news/local/rdu-airport-power-outage-december-2026/",
-        "source": "WRAL.com",
-        "publishedAt": "2026-12-24T04:02:36Z",
-        "image": "https://assets.wral.com/e1cb0c7e-7b88-4be5-ac2b-eaf4a5272be2?w=1200&h=630&height=630"
+        "title": "Trump directs administration to explore ways to curb white-collar job offshoring - The Hill",
+        "description": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various White House officials, including Commerce Sec…",
+        "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-25T03:02:00Z",
+        "image": "https://thehill.com/wp-content/uploads/sites/2/2026/08/trump_donald_lutnick_howard_080620216_AP26218744941475-1.jpg?w=1280"
+      },
+      {
+        "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
+        "description": "Stalled SB Energy listing complicates bankrolling of Ohio data center project.",
+        "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-25T02:03:00Z",
+        "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iApO4DedXTos/v0/1200x675.jpg"
+      },
+      {
+        "title": "'A Lot of Cards Are Canceled,' Jamie Dimon Says of a 10% Credit Card Rate Cap. Here's the Math for a 68-Year-Old Who Pays in Full and Her Son Who Carries a Balance - 24/7 Wall St.",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQOEVvM3hLRWlEZy1LUjk2VFNwNld4WFNJeGs4c0tVNTFyODFfeGgyTEJXU19Tc3NUTnhDbERERm5NUUhacjVuOWJxeGw5NFl1dzZkNEVaQXc2bGM2OVpPaTRkcTE4TnJsWU50blJOUVdhMkZLX04tNkZtMWxrU0NDQWNYWXo3Y09qbW1ZTURZdW0xckdvMHRmM01Bb2ctWEdsUVdzRXI4YlZwTGhUdFEyNHRER09kZzdrTWZUcjhodm02RUFwNTZlRDJJcnJUeGoyak5HRTJSTmhZSnZnRkJqaTV6ejhFN2FnSlpCeXZMTnRIYUt2dHhaVjVVNThCWjNiUGVxeTZyZGt4TkladVNuWTdkYnBRcElCMXBGY0FLakQtcGtSYVFiSQ?oc=5",
+        "source": "Google News",
+        "publishedAt": "2026-12-25T01:17:00Z",
+        "image": null
       }
     ],
     "sports": [
       {
-        "title": "Stephen Curry becomes 15th player in NBA history with 27,000 career points - AP News",
-        "description": "Stephen Curry became the 15th player in NBA history with 27,000 career points, reaching the milestone late in the first half of the Golden State Warriors’ 114-109 loss to the Los Angeles Clippers on Wednesday night. Curry entered the night needing 10 points t…",
-        "url": "https://apnews.com/article/warriors-curry-27000-points-d30e73f638cd466250622b50b343304f",
-        "source": "Associated Press",
-        "publishedAt": "2026-12-24T06:32:00Z",
-        "image": "https://dims.apnews.com/dims4/default/376eb38/2147483647/strip/true/crop/7621x5081+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe7%2Fcf%2Fd9e60fd7e0267debb2ebeb935cd6%2Faaa57870a08a47708431301dca750637"
+        "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16 - NBC Sports",
+        "description": "All three Christmas Day NFL games have major playoff implications for both teams.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+        "source": "NBCSports.com",
+        "publishedAt": "2026-12-25T10:48:46Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/832a5d9/2147483647/strip/true/crop/5229x2941+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F6e%2F100684124c9d917aacff2698813f%2F2300390632.jpg"
       },
       {
-        "title": "Lakers vs. Nuggets Player Grades: The mighty fall sometimes - Silver Screen and Roll",
-        "description": "Grading every Lakers player’s performance from the team’s 132-110 loss to the Nuggets.",
-        "url": "https://www.silverscreenandroll.com/lakers-analysis/130611/lakers-nuggets-stats-box-score-recap-austin-reaves-luka-doncic",
-        "source": "Silver Screen and Roll ",
-        "publishedAt": "2026-12-24T06:28:00Z",
-        "image": "https://platform.silverscreenandroll.com/wp-content/uploads/sites/144/2026/12/reuters-tagreuters.com2026newsml_MT1USATODAY30658395274162402.jpg?quality=90&strip=all&crop=0%2C10.730339515413%2C100%2C78.539320969174&w=1200"
+        "title": "Tailgate forecast: Christmas NFL games and college bowl games - The Weather Channel",
+        "description": "Weather forecast for Christmas NFL tailgates and weekend games: rain in Seattle, Atlanta and Miami, clear in Chicago and Denver, plus dry bowl games.",
+        "url": "https://weather.com/2026/12/25/sports-recreation/christmas-nfl-bowl-games-tailgate-forecast",
+        "source": "The Weather Channel",
+        "publishedAt": "2026-12-25T10:37:00Z",
+        "image": "https://s.w-x.co/wxnext/img/christmasnflgamej-c8ca8c.jpg"
       },
       {
-        "title": "Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Bijan Robinson as Chuba Hubbard earns elite marks - CBS Sports",
-        "description": "Chuba Hubbard earns an elite confidence score, while Matthew Stafford and Jayden Daniels are difficult to trust in Week 16",
-        "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-16-ppr-cheat-sheet/",
-        "source": "CBS Sports",
-        "publishedAt": "2026-12-24T01:46:17Z",
-        "image": "https://sportshub.cbsistatic.com/i/r/2026/12/13/c85074cc-7682-4c5c-b51c-d62abcf257fe/thumbnail/1200x675/2b16b6994aaf23835bf752dd81cb90c4/imagn-chuba-hubbard-panthers.jpg"
+        "title": "Nick Sirianni: I take responsibility for Zach Ertz not getting the Eagles receptions record - NBC Sports",
+        "description": "Ertz needs one catch to break the Eagles' career record. He got no targets in Thursday night's home finale.",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-i-take-responsibility-for-zach-ertz-not-getting-the-eagles-receptions-record",
+        "source": "NBCSports.com",
+        "publishedAt": "2026-12-25T10:00:45Z",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/de22934/2147483647/strip/true/crop/4717x2653+0+246/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2Fa2%2F2cd054f5417b9a665f52ead91ff2%2F2310722506.jpg"
       },
       {
-        "title": "Week 16 NFL picks against the spread, predictions for every game: Can Chiefs keep up with the 49ers? - Yahoo Sports",
-        "description": "The Chiefs aren't a bad team, but the 49ers are clearly on another level.",
-        "url": "https://sports.yahoo.com/nfl/betting/article/week-16-nfl-picks-against-the-spread-predictions-for-every-game-can-chiefs-keep-up-with-the-49ers-212644075.html",
-        "source": "Yahoo Entertainment",
-        "publishedAt": "2026-12-24T01:07:00Z",
-        "image": "https://s.yimg.com/lo/mysterio/api/3a6a154b68f34f68d42e404e03ca87cb379d09d0c0db834a0cd84058102f2432/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F27026003-5d25-4ecb-83f3-d2535a460af1"
+        "title": "Photos that defined 2026: check out these award-winning images and the stories behind them - Digital Camera World",
+        "description": "These 4 phenomenal photographs won major awards around the world this year – here are the stories behind the stills",
+        "url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/4-of-the-best-award-winning-photos-from-2026-including-wildlife-captured-at-2am-in-broad-daylight-and-tiny-seahorses-gathered-around-their-father",
+        "source": "Digital Camera World",
+        "publishedAt": "2026-12-25T07:22:25Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/SkrikGhTDWuDY9grLML3w5-1000-80.jpg"
       },
       {
-        "title": "Swoosh, there it is! Durant wears Nikes in 1st game since shoe giant severs ties with Rockets star - AP News",
-        "description": "Kevin Durant isn't ready to end his relationship with Nike despite their recent split. On Wednesday, Durant wore his signature Nike shoes during a game, even after the company ended their deal. He autographed the shoes and gave them to kids, saying, \"I'm KD. …",
-        "url": "https://apnews.com/article/kevin-durant-nike-termination-lebron-james-a9a14ed96f075126c7a2e628bb1af38e",
-        "source": "Associated Press",
-        "publishedAt": "2026-12-24T00:52:00Z",
-        "image": "https://dims.apnews.com/dims4/default/03fd36d/2147483647/strip/true/crop/1634x1089+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F83%2F43%2F3f71b5981484e915b10bcd897f66%2F6b616ce7b9814931a46e23ceb361d07f"
+        "title": "Panthers ‘Might Put Up 70’ Points Against Steelers, Thinks Chad Johnson - Steelers Depot",
+        "description": "The Pittsburgh Steelers were frustrated after tying the Baltimore Ravens last week, but they have to move on from that game. While they’re still in the playoff picture, that can change, especially if they lose to the Carolina Panthers on Sunday. The Panthers …",
+        "url": "https://steelersdepot.com/2026/12/panthers-might-put-up-70-points-against-steelers-thinks-chad-johnson/",
+        "source": "Steelers Depot",
+        "publishedAt": "2026-12-25T05:28:22Z",
+        "image": "https://steelersdepot.com/wp-content/uploads/2026/11/T.J.-Watt-upset-1000x600.jpg"
       }
     ]
   }
